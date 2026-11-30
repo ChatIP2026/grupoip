@@ -116,33 +116,33 @@
    RSS / portadas de sección de cada medio. Hasta 7 días solo como respaldo
    (y marcadas week:true). Fecha verificada abriendo la nota. */
 window.NOTICIERO = {
-  generado: "2026-11-27 08:40 (Lima) — tarea automática",
+  generado: "2026-11-30 08:10 (Lima) — tarea automática",
   NEWS: [
-  { color:"#FF953A", viz:"bank", week:false,
-    title:"BCP: empresas fijan tasas ante alza",
-    fig:"450", figsub:"Empresas que el BCP monitorea por El Niño; corporativos cierran deuda a 2-3 años",
-    cat:"ECONOMÍA", source:"Gestión · 27/11/2026",
-    url:"https://gestion.pe/tu-dinero/empresas-se-preparan-ante-expectativa-de-alza-de-tasas-que-medidas-toman-noticia/" },
-  { color:"#E6299C", viz:"people", week:false,
-    title:"CCL propone régimen juvenil con menos beneficios",
-    fig:"350 mil", figsub:"Jóvenes que ingresan cada año al empleo; la CCL cuestiona gratificación y CTS",
-    cat:"RRHH", source:"Perú Retail · 26/11/2026",
-    url:"https://www.peru-retail.com/somos-el-unico-pais-en-el-mundo-presidente-de-la-ccl-cuestiona-los-beneficios-laborales-en-peru/" },
-  { color:"#F52055", viz:"health", week:false,
-    title:"Ley Silla: registro de descansos del personal",
-    fig:"3 horas", figsub:"De pie o más obliga a asientos y registro; proyecto MTPE abierto 15 días",
-    cat:"LEGAL", source:"RPP · 26/11/2026",
-    url:"https://rpp.pe/economia/economia/ley-silla-empresas-deberan-llevar-un-registro-de-los-descansos-que-utilizan-sus-trabajadores-segun-proyecto-del-mtpe-noticia-1720047" },
-  { color:"#C9D1D9", viz:"layoff", week:false,
-    title:"SAP recortaría 10.000 empleos por la IA",
-    fig:"10.000", figsub:"Puestos en riesgo, al menos 9% de la plantilla; foco en producto, ingeniería y ventas",
-    cat:"IA", source:"Gestión · 27/11/2026",
-    url:"https://gestion.pe/mundo/internacional/sap-prepara-recorte-de-al-menos-10000-empleos-para-transformar-su-negocio-en-era-de-ia-noticia/" },
-  { color:"#FF953A", viz:"cart", week:false,
-    title:"Dollarcity ya suma 128 tiendas en Perú",
-    fig:"128", figsub:"Locales: eran 79 en 2024; apuntan a 1.050 en la región hacia 2031",
-    cat:"CONSUMO", source:"Perú Retail · 26/11/2026",
-    url:"https://www.peru-retail.com/dollarcity-abre-su-tienda-numero-128-en-peru-conoce-donde-se-ubica-y-que-ofrece/" },
+  { color:"#FF953A", viz:"mining", week:false,
+    title:"Inversión minera crece 40% a setiembre",
+    fig:"US$ 5.523 M", figsub:"Acumulado ene-set 2026, +40,4% anual; infraestructura sube 58,3%",
+    cat:"ECONOMÍA", source:"Andina · 30/11/2026",
+    url:"https://andina.pe/agencia/noticia-inversion-minera-registro-5523-millones-entre-enero-y-setiembre-del-2026-1101944.aspx" },
+  { color:"#E6299C", viz:"bills", week:false,
+    title:"BonoMYPE: lista de 94 mil microempresas",
+    fig:"S/ 100", figsub:"Subsidio por trabajador; 218.530 puestos protegidos con S/ 21,8 millones",
+    cat:"RRHH", source:"Infobae · 30/11/2026",
+    url:"https://www.infobae.com/peru/2026/11/30/mas-de-94000-microempresas-recibiran-subsidio-de-s100-por-trabajador-esta-es-la-lista-completa/" },
+  { color:"#F52055", viz:"calendar", week:false,
+    title:"Diciembre: tres feriados y pago triple",
+    fig:"3 feriados", figsub:"8, 9 y 25 de diciembre; trabajar sin descanso sustituto paga 100% extra",
+    cat:"LEGAL", source:"Andina · 30/11/2026",
+    url:"https://andina.pe/agencia/noticia-diciembre-tendra-tres-feriados-conoce-dias-son-y-si-habra-fin-semana-largo-1100353.aspx" },
+  { color:"#C9D1D9", viz:"ai", week:false,
+    title:"Bezos: la IA traerá escasez de trabajadores",
+    fig:"Escasez", figsub:"Para Bezos, la IA no destruye empleos: sube la productividad y falta talento",
+    cat:"IA", source:"Infobae · 30/11/2026",
+    url:"https://www.infobae.com/tecno/2026/11/30/creo-que-va-a-haber-una-escasez-de-trabajadores-como-resultado-jeff-bezos-sobre-el-efecto-de-la-ia/" },
+  { color:"#FF953A", viz:"target", week:false,
+    title:"PC Factory pausa aperturas en 2027",
+    fig:"17 tiendas", figsub:"Sin locales nuevos en 2027; este año busca crecer cerca de 100%",
+    cat:"CONSUMO", source:"Gestión · 30/11/2026",
+    url:"https://gestion.pe/economia/empresas/pc-factory-cadena-tecnologica-frena-aperturas-en-2027-pero-apunta-a-duplicar-ventas-el-plan-de-la-chilena-en-peru-noticia/" },
   ],
 
 
@@ -256,7 +256,7 @@ window.NOTICIERO = {
     crono:{ anio:2026, dias:[29,27,30,30,30,29,30,28,30,30,27,30] } }
 
 },
-  DATO: "Con la <b>gratificación de diciembre</b> y las empresas fijando deuda ante el alza de tasas, ofrece <b>talento flexible</b> para campaña: el cliente cuida su caja y escala el equipo sin planilla fija.",
+  DATO: "Con el <b>BonoMYPE</b> protegiendo 218 mil puestos y <b>tres feriados en diciembre</b>, ofrece a tus leads <b>talento flexible</b> para campaña: cubren picos sin sobrecostos del pago triple.",
 
 
 
