@@ -116,33 +116,33 @@
    RSS / portadas de sección de cada medio. Hasta 7 días solo como respaldo
    (y marcadas week:true). Fecha verificada abriendo la nota. */
 window.NOTICIERO = {
-  generado: "2026-11-30 08:10 (Lima) — tarea automática",
+  generado: "2026-12-01 08:30 (Lima) — tarea automática",
   NEWS: [
-  { color:"#FF953A", viz:"mining", week:false,
-    title:"Inversión minera crece 40% a setiembre",
-    fig:"US$ 5.523 M", figsub:"Acumulado ene-set 2026, +40,4% anual; infraestructura sube 58,3%",
-    cat:"ECONOMÍA", source:"Andina · 30/11/2026",
-    url:"https://andina.pe/agencia/noticia-inversion-minera-registro-5523-millones-entre-enero-y-setiembre-del-2026-1101944.aspx" },
-  { color:"#E6299C", viz:"bills", week:false,
-    title:"BonoMYPE: lista de 94 mil microempresas",
-    fig:"S/ 100", figsub:"Subsidio por trabajador; 218.530 puestos protegidos con S/ 21,8 millones",
-    cat:"RRHH", source:"Infobae · 30/11/2026",
-    url:"https://www.infobae.com/peru/2026/11/30/mas-de-94000-microempresas-recibiran-subsidio-de-s100-por-trabajador-esta-es-la-lista-completa/" },
-  { color:"#F52055", viz:"calendar", week:false,
-    title:"Diciembre: tres feriados y pago triple",
-    fig:"3 feriados", figsub:"8, 9 y 25 de diciembre; trabajar sin descanso sustituto paga 100% extra",
-    cat:"LEGAL", source:"Andina · 30/11/2026",
-    url:"https://andina.pe/agencia/noticia-diciembre-tendra-tres-feriados-conoce-dias-son-y-si-habra-fin-semana-largo-1100353.aspx" },
-  { color:"#C9D1D9", viz:"ai", week:false,
-    title:"Bezos: la IA traerá escasez de trabajadores",
-    fig:"Escasez", figsub:"Para Bezos, la IA no destruye empleos: sube la productividad y falta talento",
-    cat:"IA", source:"Infobae · 30/11/2026",
-    url:"https://www.infobae.com/tecno/2026/11/30/creo-que-va-a-haber-una-escasez-de-trabajadores-como-resultado-jeff-bezos-sobre-el-efecto-de-la-ia/" },
-  { color:"#FF953A", viz:"target", week:false,
-    title:"PC Factory pausa aperturas en 2027",
-    fig:"17 tiendas", figsub:"Sin locales nuevos en 2027; este año busca crecer cerca de 100%",
-    cat:"CONSUMO", source:"Gestión · 30/11/2026",
-    url:"https://gestion.pe/economia/empresas/pc-factory-cadena-tecnologica-frena-aperturas-en-2027-pero-apunta-a-duplicar-ventas-el-plan-de-la-chilena-en-peru-noticia/" },
+  { color:"#FF953A", viz:"gauge", week:false,
+    title:"Inflación sube a 6,3%, máximo desde 2023",
+    fig:"6,3%", figsub:"Anual en Lima, nov-2026; mensual +1,08%, el mayor noviembre desde 1995",
+    cat:"ECONOMÍA", source:"Gestión · 01/12/2026",
+    url:"https://gestion.pe/economia/precios-sin-freno-inflacion-ahora-supera-el-6-por-primera-vez-en-mas-de-3-anos-noticia/" },
+  { color:"#E6299C", viz:"hire", week:false,
+    title:"Campaña navideña: cuánto cuesta contratar",
+    fig:"S/ 126.977", figsub:"30 trabajadores por 2 meses con RMV S/ 1.230, régimen general",
+    cat:"RRHH", source:"Gestión · 29/11/2026",
+    url:"https://gestion.pe/economia/empresas/contratos-por-campana-navidena-cuanto-debe-presupuestar-una-empresa-para-esta-temporada-noticia/" },
+  { color:"#F52055", viz:"gavel", week:false,
+    title:"CCL rechaza proyecto que prohíbe tercerizar",
+    fig:"PL 807", figsub:"Proyecto 00807-2026 busca vetar la tercerización; CCL alerta por empleo formal",
+    cat:"LEGAL", source:"Gestión · 30/11/2026",
+    url:"https://gestion.pe/economia/ccl-proyecto-de-ley-que-prohibe-tercerizacion-empresarial-pone-en-riesgo-empleo-formal-noticia/" },
+  { color:"#10A37F", viz:"openai", week:false,
+    title:"Apple eleva a 481 sus cargos contra OpenAI",
+    fig:"481", figsub:"Secretos comerciales que Apple dice que OpenAI se llevó vía exempleados",
+    cat:"IA", source:"Infobae · 01/12/2026",
+    url:"https://www.infobae.com/estados-unidos/2026/12/01/apple-acuso-a-openai-de-robar-481-secretos-comerciales-para-crear-sus-propios-dispositivos/" },
+  { color:"#FF953A", viz:"building", week:false,
+    title:"Falabella: 8 supermercados nuevos en Perú",
+    fig:"US$ 1.100 M", figsub:"Capex récord 2027: siete Precio Uno y un Tottus, más tiendas Express",
+    cat:"CONSUMO", source:"Perú Retail · 30/11/2026",
+    url:"https://www.peru-retail.com/falabella-prepara-su-mayor-capex-historico-que-paso-con-las-tiendas-prometidas-para-2026/" },
   ],
 
 
@@ -256,7 +256,7 @@ window.NOTICIERO = {
     crono:{ anio:2026, dias:[29,27,30,30,30,29,30,28,30,30,27,30] } }
 
 },
-  DATO: "Con el <b>BonoMYPE</b> protegiendo 218 mil puestos y <b>tres feriados en diciembre</b>, ofrece a tus leads <b>talento flexible</b> para campaña: cubren picos sin sobrecostos del pago triple.",
+  DATO: "Con <b>inflación de 6,3%</b> y campaña navideña, ofrece a tus leads <b>talento flexible</b>: 30 personas por 2 meses cuestan unos <b>S/ 127 mil</b>; iPartner lo simplifica.",
 
 
 
