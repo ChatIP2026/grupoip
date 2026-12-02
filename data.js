@@ -116,33 +116,33 @@
    RSS / portadas de sección de cada medio. Hasta 7 días solo como respaldo
    (y marcadas week:true). Fecha verificada abriendo la nota. */
 window.NOTICIERO = {
-  generado: "2026-12-01 08:30 (Lima) — tarea automática",
+  generado: "2026-12-02 08:20 (Lima) — tarea automática",
   NEWS: [
-  { color:"#FF953A", viz:"gauge", week:false,
-    title:"Inflación sube a 6,3%, máximo desde 2023",
-    fig:"6,3%", figsub:"Anual en Lima, nov-2026; mensual +1,08%, el mayor noviembre desde 1995",
-    cat:"ECONOMÍA", source:"Gestión · 01/12/2026",
-    url:"https://gestion.pe/economia/precios-sin-freno-inflacion-ahora-supera-el-6-por-primera-vez-en-mas-de-3-anos-noticia/" },
-  { color:"#E6299C", viz:"hire", week:false,
-    title:"Campaña navideña: cuánto cuesta contratar",
-    fig:"S/ 126.977", figsub:"30 trabajadores por 2 meses con RMV S/ 1.230, régimen general",
-    cat:"RRHH", source:"Gestión · 29/11/2026",
-    url:"https://gestion.pe/economia/empresas/contratos-por-campana-navidena-cuanto-debe-presupuestar-una-empresa-para-esta-temporada-noticia/" },
-  { color:"#F52055", viz:"gavel", week:false,
-    title:"CCL rechaza proyecto que prohíbe tercerizar",
-    fig:"PL 807", figsub:"Proyecto 00807-2026 busca vetar la tercerización; CCL alerta por empleo formal",
-    cat:"LEGAL", source:"Gestión · 30/11/2026",
-    url:"https://gestion.pe/economia/ccl-proyecto-de-ley-que-prohibe-tercerizacion-empresarial-pone-en-riesgo-empleo-formal-noticia/" },
-  { color:"#10A37F", viz:"openai", week:false,
-    title:"Apple eleva a 481 sus cargos contra OpenAI",
-    fig:"481", figsub:"Secretos comerciales que Apple dice que OpenAI se llevó vía exempleados",
-    cat:"IA", source:"Infobae · 01/12/2026",
-    url:"https://www.infobae.com/estados-unidos/2026/12/01/apple-acuso-a-openai-de-robar-481-secretos-comerciales-para-crear-sus-propios-dispositivos/" },
-  { color:"#FF953A", viz:"building", week:false,
-    title:"Falabella: 8 supermercados nuevos en Perú",
-    fig:"US$ 1.100 M", figsub:"Capex récord 2027: siete Precio Uno y un Tottus, más tiendas Express",
-    cat:"CONSUMO", source:"Perú Retail · 30/11/2026",
-    url:"https://www.peru-retail.com/falabella-prepara-su-mayor-capex-historico-que-paso-con-las-tiendas-prometidas-para-2026/" },
+  { color:"#FF953A", viz:"ship", week:false,
+    title:"Importaciones navideñas ya superan todo 2025",
+    fig:"+34%", figsub:"US$ 56 M a octubre, +41,6% interanual; más del 98% llega desde China",
+    cat:"ECONOMÍA", source:"Andina · 02/12/2026",
+    url:"https://andina.pe/agencia/noticia-importaciones-navidenas-baten-record-y-ya-superan-34-al-total-registrado-2025-1102222.aspx" },
+  { color:"#E6299C", viz:"ranking", week:false,
+    title:"Ingreso laboral sube 7,2% a S/ 1.982",
+    fig:"S/ 1.982", figsub:"Promedio mensual nacional (INEI); Lima lidera con S/ 2.580, Juliaca cierra con S/ 1.407",
+    cat:"RRHH", source:"Andina · 02/12/2026",
+    url:"https://andina.pe/agencia/noticia-conoce-ranking-las-ciudades-mejores-ingresos-mensuales-provenientes-del-trabajo-1100189.aspx" },
+  { color:"#F52055", viz:"shield", week:false,
+    title:"El Niño: suspensión perfecta, último recurso",
+    fig:"DS 025", figsub:"MTPE ordena teletrabajo, turnos, vacaciones y licencia antes de suspender labores",
+    cat:"LEGAL", source:"Andina · 02/12/2026",
+    url:"https://andina.pe/agencia/noticia-fenomeno-nino-ministerio-trabajo-dispone-medidas-laborales-para-proteger-empleo-1102234.aspx" },
+  { color:"#C9D1D9", viz:"ai", week:false,
+    title:"Agentes de IA: 4x con setup previo",
+    fig:"4x", figsub:"Equipos que prepararon su entorno 1-2 meses; sin cambios, solo +10% a +30%",
+    cat:"IA", source:"Infobae · 02/12/2026",
+    url:"https://www.infobae.com/peru/2026/12/02/un-solo-desarrollador-ya-puede-hacer-el-trabajo-de-un-equipo-entero-peru-esta-listo-para-la-era-agentica/" },
+  { color:"#FF953A", viz:"cart", week:false,
+    title:"4 de cada 10 familias buscan marcas baratas",
+    fig:"4 de 10", figsub:"Cambiarían a marcas económicas; 42,9% acopia básicos ante El Niño (Worldpanel)",
+    cat:"CONSUMO", source:"Gestión · 01/12/2026",
+    url:"https://gestion.pe/economia/empresas/cuatro-de-cada-10-familias-cambian-a-marcas-mas-economicas-en-el-marco-del-fen-noticia/" },
   ],
 
 
@@ -256,7 +256,7 @@ window.NOTICIERO = {
     crono:{ anio:2026, dias:[29,27,30,30,30,29,30,28,30,30,27,30] } }
 
 },
-  DATO: "Con <b>inflación de 6,3%</b> y campaña navideña, ofrece a tus leads <b>talento flexible</b>: 30 personas por 2 meses cuestan unos <b>S/ 127 mil</b>; iPartner lo simplifica.",
+  DATO: "Con <b>importaciones navideñas +34%</b> y <b>4 de 10 familias</b> cambiando a marcas baratas, ofrece a tus clientes retail talento flexible para vender más sin inflar planilla.",
 
 
 
