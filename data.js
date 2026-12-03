@@ -116,33 +116,33 @@
    RSS / portadas de sección de cada medio. Hasta 7 días solo como respaldo
    (y marcadas week:true). Fecha verificada abriendo la nota. */
 window.NOTICIERO = {
-  generado: "2026-12-02 08:20 (Lima) — tarea automática",
+  generado: "2026-12-03 08:20 (Lima) — tarea automática",
   NEWS: [
-  { color:"#FF953A", viz:"ship", week:false,
-    title:"Importaciones navideñas ya superan todo 2025",
-    fig:"+34%", figsub:"US$ 56 M a octubre, +41,6% interanual; más del 98% llega desde China",
-    cat:"ECONOMÍA", source:"Andina · 02/12/2026",
-    url:"https://andina.pe/agencia/noticia-importaciones-navidenas-baten-record-y-ya-superan-34-al-total-registrado-2025-1102222.aspx" },
-  { color:"#E6299C", viz:"ranking", week:false,
-    title:"Ingreso laboral sube 7,2% a S/ 1.982",
-    fig:"S/ 1.982", figsub:"Promedio mensual nacional (INEI); Lima lidera con S/ 2.580, Juliaca cierra con S/ 1.407",
-    cat:"RRHH", source:"Andina · 02/12/2026",
-    url:"https://andina.pe/agencia/noticia-conoce-ranking-las-ciudades-mejores-ingresos-mensuales-provenientes-del-trabajo-1100189.aspx" },
-  { color:"#F52055", viz:"shield", week:false,
-    title:"El Niño: suspensión perfecta, último recurso",
-    fig:"DS 025", figsub:"MTPE ordena teletrabajo, turnos, vacaciones y licencia antes de suspender labores",
-    cat:"LEGAL", source:"Andina · 02/12/2026",
-    url:"https://andina.pe/agencia/noticia-fenomeno-nino-ministerio-trabajo-dispone-medidas-laborales-para-proteger-empleo-1102234.aspx" },
-  { color:"#C9D1D9", viz:"ai", week:false,
-    title:"Agentes de IA: 4x con setup previo",
-    fig:"4x", figsub:"Equipos que prepararon su entorno 1-2 meses; sin cambios, solo +10% a +30%",
+  { color:"#FF953A", viz:"truck", week:false,
+    title:"Chancay: Cosco invertirá US$ 49 M más",
+    fig:"US$ 49 M", figsub:"Ampliación de muelles y manejo de graneles ante Senace; más carga y empleo logístico",
+    cat:"ECONOMÍA", source:"Gestión · 03/12/2026",
+    url:"https://gestion.pe/economia/empresas/puerto-de-chancay-cosco-shipping-proyecta-cambios-en-sus-operaciones-con-inversion-de-us-49-millones-noticia/" },
+  { color:"#E6299C", viz:"doc", week:false,
+    title:"Canasta navideña: ojo con la costumbre laboral",
+    fig:"3.er año", figsub:"Beneficio voluntario dado 2 años seguidos se vuelve exigible, según la Corte Suprema",
+    cat:"RRHH", source:"Gestión · 03/12/2026",
+    url:"https://gestion.pe/economia/management-empleo/canastas-navidenas-las-empresas-pueden-dejar-de-entregarlas-a-sus-trabajadores-noticia/" },
+  { color:"#F52055", viz:"legal", week:false,
+    title:"Licencia por paternidad: hasta 10 días más",
+    fig:"+10 días", figsub:"Predictamen aprobado: extra compensable o sin goce, sin costo para EsSalud",
+    cat:"LEGAL", source:"Gestión · 03/12/2026",
+    url:"https://gestion.pe/economia/comision-de-trabajo-del-congreso-aprueba-proyecto-que-amplia-licencia-por-paternidad-noticia/" },
+  { color:"#4C8DF6", viz:"gemini", week:false,
+    title:"Gemini 4 Live traduce en 70 idiomas",
+    fig:"0,39 s", figsub:"Responde por voz en 0,39 s; llega a Traductor, Meet y Búsqueda de Google",
     cat:"IA", source:"Infobae · 02/12/2026",
-    url:"https://www.infobae.com/peru/2026/12/02/un-solo-desarrollador-ya-puede-hacer-el-trabajo-de-un-equipo-entero-peru-esta-listo-para-la-era-agentica/" },
-  { color:"#FF953A", viz:"cart", week:false,
-    title:"4 de cada 10 familias buscan marcas baratas",
-    fig:"4 de 10", figsub:"Cambiarían a marcas económicas; 42,9% acopia básicos ante El Niño (Worldpanel)",
-    cat:"CONSUMO", source:"Gestión · 01/12/2026",
-    url:"https://gestion.pe/economia/empresas/cuatro-de-cada-10-familias-cambian-a-marcas-mas-economicas-en-el-marco-del-fen-noticia/" },
+    url:"https://www.infobae.com/tecno/2026/12/02/google-lanza-gemini-4-live-y-live-translate-responden-en-039-segundos-y-traducen-en-70-idiomas/" },
+  { color:"#FF953A", viz:"building", week:false,
+    title:"The Square abre en Surco el 10 de diciembre",
+    fig:"94%", figsub:"Ocupado con unas 50 marcas; Wong, Smart Fit y Dollarcity como anclas",
+    cat:"CONSUMO", source:"Gestión · 03/12/2026",
+    url:"https://gestion.pe/economia/empresas/distrito-que-acoge-al-jockey-plaza-ahora-recibe-otro-centro-comercial-la-propuesta-de-the-square-noticia/" },
   ],
 
 
@@ -256,7 +256,7 @@ window.NOTICIERO = {
     crono:{ anio:2026, dias:[29,27,30,30,30,29,30,28,30,30,27,30] } }
 
 },
-  DATO: "Con <b>importaciones navideñas +34%</b> y <b>4 de 10 familias</b> cambiando a marcas baratas, ofrece a tus clientes retail talento flexible para vender más sin inflar planilla.",
+  DATO: "Con <b>The Square 94% ocupado</b> y Chancay sumando <b>US$ 49 M</b>, pregunta a tus clientes retail y logística si su planilla ya cubre las aperturas de enero.",
 
 
 
