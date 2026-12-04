@@ -116,33 +116,33 @@
    RSS / portadas de sección de cada medio. Hasta 7 días solo como respaldo
    (y marcadas week:true). Fecha verificada abriendo la nota. */
 window.NOTICIERO = {
-  generado: "2026-12-03 08:20 (Lima) — tarea automática",
+  generado: "2026-12-04 08:15 (Lima) — tarea automática",
   NEWS: [
-  { color:"#FF953A", viz:"truck", week:false,
-    title:"Chancay: Cosco invertirá US$ 49 M más",
-    fig:"US$ 49 M", figsub:"Ampliación de muelles y manejo de graneles ante Senace; más carga y empleo logístico",
-    cat:"ECONOMÍA", source:"Gestión · 03/12/2026",
-    url:"https://gestion.pe/economia/empresas/puerto-de-chancay-cosco-shipping-proyecta-cambios-en-sus-operaciones-con-inversion-de-us-49-millones-noticia/" },
-  { color:"#E6299C", viz:"doc", week:false,
-    title:"Canasta navideña: ojo con la costumbre laboral",
-    fig:"3.er año", figsub:"Beneficio voluntario dado 2 años seguidos se vuelve exigible, según la Corte Suprema",
-    cat:"RRHH", source:"Gestión · 03/12/2026",
-    url:"https://gestion.pe/economia/management-empleo/canastas-navidenas-las-empresas-pueden-dejar-de-entregarlas-a-sus-trabajadores-noticia/" },
-  { color:"#F52055", viz:"legal", week:false,
-    title:"Licencia por paternidad: hasta 10 días más",
-    fig:"+10 días", figsub:"Predictamen aprobado: extra compensable o sin goce, sin costo para EsSalud",
-    cat:"LEGAL", source:"Gestión · 03/12/2026",
-    url:"https://gestion.pe/economia/comision-de-trabajo-del-congreso-aprueba-proyecto-que-amplia-licencia-por-paternidad-noticia/" },
-  { color:"#4C8DF6", viz:"gemini", week:false,
-    title:"Gemini 4 Live traduce en 70 idiomas",
-    fig:"0,39 s", figsub:"Responde por voz en 0,39 s; llega a Traductor, Meet y Búsqueda de Google",
-    cat:"IA", source:"Infobae · 02/12/2026",
-    url:"https://www.infobae.com/tecno/2026/12/02/google-lanza-gemini-4-live-y-live-translate-responden-en-039-segundos-y-traducen-en-70-idiomas/" },
-  { color:"#FF953A", viz:"building", week:false,
-    title:"The Square abre en Surco el 10 de diciembre",
-    fig:"94%", figsub:"Ocupado con unas 50 marcas; Wong, Smart Fit y Dollarcity como anclas",
-    cat:"CONSUMO", source:"Gestión · 03/12/2026",
-    url:"https://gestion.pe/economia/empresas/distrito-que-acoge-al-jockey-plaza-ahora-recibe-otro-centro-comercial-la-propuesta-de-the-square-noticia/" },
+  { color:"#FF953A", viz:"tax", week:false,
+    title:"Sunat recaudó S/ 18.398 M en noviembre",
+    fig:"+16,4%", figsub:"Ingresos tributarios al alza por IGV a importaciones (+38,9%); renta cae 8,4%",
+    cat:"ECONOMÍA", source:"La República · 03/12/2026",
+    url:"https://larepublica.pe/economia/2026/12/03/sunat-recaudo-s18398-millones-en-noviembre-ingresos-tributarios-crecieron-164-por-mayor-igv-a-las-importaciones-hnews-31371" },
+  { color:"#E6299C", viz:"health", week:false,
+    title:"Menopausia: talento que renuncia en silencio",
+    fig:"4 millones", figsub:"Mujeres de LatAm llegarán a la menopausia en 2027; síntomas empujan renuncias",
+    cat:"RRHH", source:"BBC Mundo · 03/12/2026",
+    url:"https://www.bbc.com/mundo/articles/cm930n75gjgzo" },
+  { color:"#F52055", viz:"mining", week:false,
+    title:"Reinfo: dos dictámenes, plazo hasta 2027",
+    fig:"31/12/2027", figsub:"Comisión aprobó ampliar 1 año (7-6); dictamen en minoría cierra el registro este 2026",
+    cat:"LEGAL", source:"La República · 03/12/2026",
+    url:"https://larepublica.pe/economia/2026/12/03/reinfo-dictamen-en-minoria-plantea-cerrar-el-registro-en-2026-y-dar-seis-meses-mas-para-formalizarse-hnews-77373" },
+  { color:"#C9D1D9", viz:"ai", week:false,
+    title:"42% de posts en LinkedIn los escribe IA",
+    fig:"42%", figsub:"GPTZero analizó 5,5 millones de posts; LinkedIn ya recorta el alcance del contenido flojo",
+    cat:"IA", source:"Infobae · 03/12/2026",
+    url:"https://www.infobae.com/tecno/2026/12/03/detectan-que-el-42-de-las-publicaciones-de-linkedin-son-creadas-con-ia/" },
+  { color:"#FF953A", viz:"cart", week:false,
+    title:"Cenco El Golf abre en Trujillo con Wong",
+    fig:"250 empleos", figsub:"Strip center de 5.860 m² y supermercado Wong n.º 21 del país, con Starbucks y Mac Center",
+    cat:"CONSUMO", source:"Perú Retail · 03/12/2026",
+    url:"https://www.peru-retail.com/cencosud-inaugura-su-nuevo-strip-center-cenco-el-golf-que-tiendas-reune/" },
   ],
 
 
@@ -256,7 +256,7 @@ window.NOTICIERO = {
     crono:{ anio:2026, dias:[29,27,30,30,30,29,30,28,30,30,27,30] } }
 
 },
-  DATO: "Con <b>The Square 94% ocupado</b> y Chancay sumando <b>US$ 49 M</b>, pregunta a tus clientes retail y logística si su planilla ya cubre las aperturas de enero.",
+  DATO: "Con <b>42% de posts de LinkedIn escritos con IA</b>, diferencia a tu marca: cuenta casos reales de clientes y cierra cada post con un CTA a conversación.",
 
 
 
