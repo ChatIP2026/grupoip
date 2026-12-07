@@ -116,33 +116,33 @@
    RSS / portadas de sección de cada medio. Hasta 7 días solo como respaldo
    (y marcadas week:true). Fecha verificada abriendo la nota. */
 window.NOTICIERO = {
-  generado: "2026-12-04 08:15 (Lima) — tarea automática",
+  generado: "2026-12-07 08:20 (Lima) — tarea automática",
   NEWS: [
-  { color:"#FF953A", viz:"tax", week:false,
-    title:"Sunat recaudó S/ 18.398 M en noviembre",
-    fig:"+16,4%", figsub:"Ingresos tributarios al alza por IGV a importaciones (+38,9%); renta cae 8,4%",
-    cat:"ECONOMÍA", source:"La República · 03/12/2026",
-    url:"https://larepublica.pe/economia/2026/12/03/sunat-recaudo-s18398-millones-en-noviembre-ingresos-tributarios-crecieron-164-por-mayor-igv-a-las-importaciones-hnews-31371" },
-  { color:"#E6299C", viz:"health", week:false,
-    title:"Menopausia: talento que renuncia en silencio",
-    fig:"4 millones", figsub:"Mujeres de LatAm llegarán a la menopausia en 2027; síntomas empujan renuncias",
-    cat:"RRHH", source:"BBC Mundo · 03/12/2026",
-    url:"https://www.bbc.com/mundo/articles/cm930n75gjgzo" },
-  { color:"#F52055", viz:"mining", week:false,
-    title:"Reinfo: dos dictámenes, plazo hasta 2027",
-    fig:"31/12/2027", figsub:"Comisión aprobó ampliar 1 año (7-6); dictamen en minoría cierra el registro este 2026",
-    cat:"LEGAL", source:"La República · 03/12/2026",
-    url:"https://larepublica.pe/economia/2026/12/03/reinfo-dictamen-en-minoria-plantea-cerrar-el-registro-en-2026-y-dar-seis-meses-mas-para-formalizarse-hnews-77373" },
-  { color:"#C9D1D9", viz:"ai", week:false,
-    title:"42% de posts en LinkedIn los escribe IA",
-    fig:"42%", figsub:"GPTZero analizó 5,5 millones de posts; LinkedIn ya recorta el alcance del contenido flojo",
-    cat:"IA", source:"Infobae · 03/12/2026",
-    url:"https://www.infobae.com/tecno/2026/12/03/detectan-que-el-42-de-las-publicaciones-de-linkedin-son-creadas-con-ia/" },
-  { color:"#FF953A", viz:"cart", week:false,
-    title:"Cenco El Golf abre en Trujillo con Wong",
-    fig:"250 empleos", figsub:"Strip center de 5.860 m² y supermercado Wong n.º 21 del país, con Starbucks y Mac Center",
-    cat:"CONSUMO", source:"Perú Retail · 03/12/2026",
-    url:"https://www.peru-retail.com/cencosud-inaugura-su-nuevo-strip-center-cenco-el-golf-que-tiendas-reune/" },
+  { color:"#FF953A", viz:"ship", week:false,
+    title:"Exportaciones superan en 10 meses todo 2025",
+    fig:"US$ 93.669 M", figsub:"Alza de 28% a octubre; minería aporta US$ 67.664 M y Mincetur proyecta US$ 110 mil M",
+    cat:"ECONOMÍA", source:"Infobae · 06/12/2026",
+    url:"https://www.infobae.com/peru/2026/12/06/peru-supera-los-usd-90-mil-millones-en-exportaciones-y-acaricia-un-nuevo-record-7-de-cada-10-dolares-provino-de-la-mineria/" },
+  { color:"#E6299C", viz:"chart-down", week:false,
+    title:"Poder de compra en planilla cae 0,6%",
+    fig:"-0,6%", figsub:"Ingreso real privado en S/ 3.000 a setiembre; en el 3T cayó 2,4% (BCRP)",
+    cat:"RRHH", source:"Gestión · 06/12/2026",
+    url:"https://gestion.pe/economia/salarios-poder-de-compra-de-trabajadores-cae-en-casi-todos-los-sectores-que-esperar-al-cierre-del-2026-noticia/" },
+  { color:"#F52055", viz:"clock", week:false,
+    title:"Licencia de 16 horas para reuniones del colegio",
+    fig:"16 horas", figsub:"PL 731: permiso remunerado al año, aviso de 72 h, para padres de inicial y primaria",
+    cat:"LEGAL", source:"Gestión · 07/12/2026",
+    url:"https://gestion.pe/economia/management-empleo/darian-licencia-remunerada-a-trabajadores-para-asistir-a-reuniones-en-colegios-de-sus-hijos-noticia/" },
+  { color:"#10A37F", viz:"openai", week:false,
+    title:"Mercado Libre bloquea a ChatGPT y Claude",
+    fig:"7 bots", figsub:"Veta a agentes de compra de IA en su sitio mientras desarrolla su propio asistente",
+    cat:"IA", source:"Infobae · 05/12/2026",
+    url:"https://www.infobae.com/tecno/2026/12/05/mercado-libre-prohibe-a-chatgpt-claude-y-perplexity-entrar-a-su-sitio-para-comprar-por-los-usuarios/" },
+  { color:"#FF953A", viz:"building", week:false,
+    title:"Marina City Center abre en San Miguel",
+    fig:"13.000 m²", figsub:"Marcha blanca del mall en el ex Marina Park; las tiendas abren de forma progresiva",
+    cat:"CONSUMO", source:"Perú Retail · 05/12/2026",
+    url:"https://www.peru-retail.com/marina-city-center-abre-sus-puertas-en-san-miguel-que-marcas-ya-operan-y-cuales-abriran/" },
   ],
 
 
@@ -256,7 +256,7 @@ window.NOTICIERO = {
     crono:{ anio:2026, dias:[29,27,30,30,30,29,30,28,30,30,27,30] } }
 
 },
-  DATO: "Con <b>42% de posts de LinkedIn escritos con IA</b>, diferencia a tu marca: cuenta casos reales de clientes y cierra cada post con un CTA a conversación.",
+  DATO: "Con <b>-0,6% de poder de compra real</b> en planilla, vende retención: bonos y beneficios no monetarios frenan la rotación del personal de campaña de tus clientes.",
 
 
 
