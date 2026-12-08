@@ -116,33 +116,33 @@
    RSS / portadas de sección de cada medio. Hasta 7 días solo como respaldo
    (y marcadas week:true). Fecha verificada abriendo la nota. */
 window.NOTICIERO = {
-  generado: "2026-12-07 08:20 (Lima) — tarea automática",
+  generado: "2026-12-08 08:15 (Lima) — tarea automática",
   NEWS: [
-  { color:"#FF953A", viz:"ship", week:false,
-    title:"Exportaciones superan en 10 meses todo 2025",
-    fig:"US$ 93.669 M", figsub:"Alza de 28% a octubre; minería aporta US$ 67.664 M y Mincetur proyecta US$ 110 mil M",
-    cat:"ECONOMÍA", source:"Infobae · 06/12/2026",
-    url:"https://www.infobae.com/peru/2026/12/06/peru-supera-los-usd-90-mil-millones-en-exportaciones-y-acaricia-un-nuevo-record-7-de-cada-10-dolares-provino-de-la-mineria/" },
-  { color:"#E6299C", viz:"chart-down", week:false,
-    title:"Poder de compra en planilla cae 0,6%",
-    fig:"-0,6%", figsub:"Ingreso real privado en S/ 3.000 a setiembre; en el 3T cayó 2,4% (BCRP)",
-    cat:"RRHH", source:"Gestión · 06/12/2026",
-    url:"https://gestion.pe/economia/salarios-poder-de-compra-de-trabajadores-cae-en-casi-todos-los-sectores-que-esperar-al-cierre-del-2026-noticia/" },
-  { color:"#F52055", viz:"clock", week:false,
-    title:"Licencia de 16 horas para reuniones del colegio",
-    fig:"16 horas", figsub:"PL 731: permiso remunerado al año, aviso de 72 h, para padres de inicial y primaria",
-    cat:"LEGAL", source:"Gestión · 07/12/2026",
-    url:"https://gestion.pe/economia/management-empleo/darian-licencia-remunerada-a-trabajadores-para-asistir-a-reuniones-en-colegios-de-sus-hijos-noticia/" },
-  { color:"#10A37F", viz:"openai", week:false,
-    title:"Mercado Libre bloquea a ChatGPT y Claude",
-    fig:"7 bots", figsub:"Veta a agentes de compra de IA en su sitio mientras desarrolla su propio asistente",
-    cat:"IA", source:"Infobae · 05/12/2026",
-    url:"https://www.infobae.com/tecno/2026/12/05/mercado-libre-prohibe-a-chatgpt-claude-y-perplexity-entrar-a-su-sitio-para-comprar-por-los-usuarios/" },
-  { color:"#FF953A", viz:"building", week:false,
-    title:"Marina City Center abre en San Miguel",
-    fig:"13.000 m²", figsub:"Marcha blanca del mall en el ex Marina Park; las tiendas abren de forma progresiva",
-    cat:"CONSUMO", source:"Perú Retail · 05/12/2026",
-    url:"https://www.peru-retail.com/marina-city-center-abre-sus-puertas-en-san-miguel-que-marcas-ya-operan-y-cuales-abriran/" },
+  { color:"#FF953A", viz:"gauge", week:false,
+    title:"Empresas más pesimistas a tres meses",
+    fig:"46,1", figsub:"Índice de expectativas a 3 meses, bajo 50 por segundo mes; comercio cae a 41,4 (BCRP)",
+    cat:"ECONOMÍA", source:"La República · 07/12/2026",
+    url:"https://larepublica.pe/economia/2026/12/07/empresas-ven-con-pesimismo-la-economia-peruana-para-los-proximos-tres-meses-segun-el-bcrp-hnews-209398" },
+  { color:"#E6299C", viz:"bills", week:false,
+    title:"Gratificación: depósito hasta el 15 de dic",
+    fig:"S/ 1.340,70", figsub:"Monto con RMV de S/ 1.230 y bono de 9% EsSalud; en EPS son S/ 1.313,03",
+    cat:"RRHH", source:"La República · 07/12/2026",
+    url:"https://larepublica.pe/economia/2026/12/07/nueva-rmv-eleva-la-gratificacion-de-diciembre-pago-llegara-a-s1340-para-quienes-ganan-el-minimo-hnews-546980" },
+  { color:"#F52055", viz:"gavel", week:false,
+    title:"Senado define cierre del Reinfo",
+    fig:"31 dic", figsub:"Ley MAPE cierra el registro y da 6 meses más; Senado busca votar antes del 15 de diciembre",
+    cat:"LEGAL", source:"La República · 07/12/2026",
+    url:"https://larepublica.pe/economia/2026/12/07/ley-mape-senado-promete-votar-proyecto-que-plantea-cerrar-el-reinfo-antes-del-15-de-diciembre-hnews-272013" },
+  { color:"#C9D1D9", viz:"ai", week:false,
+    title:"Gigantes tech piden blindar la seguridad web",
+    fig:"2 años", figsub:"Google, Apple, Microsoft y OpenAI piden actuar: la era cuántica podría llegar antes",
+    cat:"IA", source:"Infobae · 07/12/2026",
+    url:"https://www.infobae.com/tecno/2026/12/07/la-amenaza-de-la-computacion-cuantica-por-que-google-apple-microsoft-y-openai-quieren-blindar-internet/" },
+  { color:"#FF953A", viz:"cart", week:false,
+    title:"Decathlon llegaría al Perú en 2027",
+    fig:"5.000 m²", figsub:"1.ª tienda en Jockey Plaza, con casi la mitad del local; negocia otra en Parque Arauco",
+    cat:"CONSUMO", source:"Perú Retail · 07/12/2026",
+    url:"https://www.peru-retail.com/decathlon-alista-su-ingreso-al-peru-que-se-sabe-de-sus-primeras-tiendas-y-planes-comerciales/" },
   ],
 
 
@@ -256,7 +256,7 @@ window.NOTICIERO = {
     crono:{ anio:2026, dias:[29,27,30,30,30,29,30,28,30,30,27,30] } }
 
 },
-  DATO: "Con <b>-0,6% de poder de compra real</b> en planilla, vende retención: bonos y beneficios no monetarios frenan la rotación del personal de campaña de tus clientes.",
+  DATO: "Con <b>el índice de expectativas en 46,1</b>, las empresas congelan decisiones: ofrece contratación flexible y temporal para que tu lead cierre el año sin comprometer su planilla fija.",
 
 
 
