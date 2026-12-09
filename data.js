@@ -116,33 +116,28 @@
    RSS / portadas de sección de cada medio. Hasta 7 días solo como respaldo
    (y marcadas week:true). Fecha verificada abriendo la nota. */
 window.NOTICIERO = {
-  generado: "2026-12-08 08:15 (Lima) — tarea automática",
+  generado: "2026-12-09 08:15 (Lima) — tarea automática",
   NEWS: [
-  { color:"#FF953A", viz:"gauge", week:false,
-    title:"Empresas más pesimistas a tres meses",
-    fig:"46,1", figsub:"Índice de expectativas a 3 meses, bajo 50 por segundo mes; comercio cae a 41,4 (BCRP)",
-    cat:"ECONOMÍA", source:"La República · 07/12/2026",
-    url:"https://larepublica.pe/economia/2026/12/07/empresas-ven-con-pesimismo-la-economia-peruana-para-los-proximos-tres-meses-segun-el-bcrp-hnews-209398" },
-  { color:"#E6299C", viz:"bills", week:false,
-    title:"Gratificación: depósito hasta el 15 de dic",
-    fig:"S/ 1.340,70", figsub:"Monto con RMV de S/ 1.230 y bono de 9% EsSalud; en EPS son S/ 1.313,03",
-    cat:"RRHH", source:"La República · 07/12/2026",
-    url:"https://larepublica.pe/economia/2026/12/07/nueva-rmv-eleva-la-gratificacion-de-diciembre-pago-llegara-a-s1340-para-quienes-ganan-el-minimo-hnews-546980" },
-  { color:"#F52055", viz:"gavel", week:false,
-    title:"Senado define cierre del Reinfo",
-    fig:"31 dic", figsub:"Ley MAPE cierra el registro y da 6 meses más; Senado busca votar antes del 15 de diciembre",
-    cat:"LEGAL", source:"La República · 07/12/2026",
-    url:"https://larepublica.pe/economia/2026/12/07/ley-mape-senado-promete-votar-proyecto-que-plantea-cerrar-el-reinfo-antes-del-15-de-diciembre-hnews-272013" },
-  { color:"#C9D1D9", viz:"ai", week:false,
-    title:"Gigantes tech piden blindar la seguridad web",
-    fig:"2 años", figsub:"Google, Apple, Microsoft y OpenAI piden actuar: la era cuántica podría llegar antes",
-    cat:"IA", source:"Infobae · 07/12/2026",
-    url:"https://www.infobae.com/tecno/2026/12/07/la-amenaza-de-la-computacion-cuantica-por-que-google-apple-microsoft-y-openai-quieren-blindar-internet/" },
-  { color:"#FF953A", viz:"cart", week:false,
-    title:"Decathlon llegaría al Perú en 2027",
-    fig:"5.000 m²", figsub:"1.ª tienda en Jockey Plaza, con casi la mitad del local; negocia otra en Parque Arauco",
-    cat:"CONSUMO", source:"Perú Retail · 07/12/2026",
-    url:"https://www.peru-retail.com/decathlon-alista-su-ingreso-al-peru-que-se-sabe-de-sus-primeras-tiendas-y-planes-comerciales/" },
+  { color:"#FF953A", viz:"invest", week:false,
+    title:"Inversión privada crecería 6,9% en 2027",
+    fig:"6,9%", figsub:"Proyección de inversión privada pese a El Niño; el PBI pasaría de 4,2% a 2,8%-3%",
+    cat:"ECONOMÍA", source:"Andina · 09/12/2026",
+    url:"https://andina.pe/agencia/noticia-carranza-inversion-privada-creceria-69-2027-pese-a-riesgos-economicos-y-climaticos-1103071.aspx" },
+  { color:"#E6299C", viz:"hire", week:false,
+    title:"Temporales: Sunafil pierde caso en el TFL",
+    fig:"3 años", figsub:"Plazo máximo del contrato por incremento de actividad; basta acreditar la causa",
+    cat:"RRHH", source:"Gestión · 08/12/2026",
+    url:"https://gestion.pe/economia/management-empleo/trabajadores-temporales-por-incremento-de-actividad-los-verdaderos-requisitos-para-justificar-esto-contratos-lo-que-dice-sunafil-y-el-tribunal-de-fiscalizacion-laboral-noticia/" },
+  { color:"#4C8DF6", viz:"gemini", week:false,
+    title:"Google lanza Nano Banana 3 para creatividades",
+    fig:"3-6 capas", figsub:"Separa una imagen en capas PNG, exporta fondos transparentes y llega a Google Ads",
+    cat:"IA", source:"Infobae · 09/12/2026",
+    url:"https://www.infobae.com/tecno/2026/12/09/google-lanzo-nano-banana-3-una-ia-que-separa-una-imagen-en-capas-y-exporta-fondos-transparentes/" },
+  { color:"#FF953A", viz:"building", week:false,
+    title:"Holi abre en Punta Hermosa y llega a 16 locales",
+    fig:"16 locales", figsub:"Ocho aperturas en 2026 para el supermercado en el sur de Lima",
+    cat:"CONSUMO", source:"Perú Retail · 08/12/2026",
+    url:"https://www.peru-retail.com/supermercados-holi-abre-una-nueva-tienda-en-un-distrito-costero-donde-se-ubica/" },
   ],
 
 
@@ -256,7 +251,7 @@ window.NOTICIERO = {
     crono:{ anio:2026, dias:[29,27,30,30,30,29,30,28,30,30,27,30] } }
 
 },
-  DATO: "Con <b>el índice de expectativas en 46,1</b>, las empresas congelan decisiones: ofrece contratación flexible y temporal para que tu lead cierre el año sin comprometer su planilla fija.",
+  DATO: "Con <b>3 años de plazo</b> y el TFL a favor, tu cliente puede contratar temporales de campaña con respaldo: ofrécele pipeline de talento con sustento documentado.",
 
 
 
