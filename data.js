@@ -116,28 +116,33 @@
    RSS / portadas de sección de cada medio. Hasta 7 días solo como respaldo
    (y marcadas week:true). Fecha verificada abriendo la nota. */
 window.NOTICIERO = {
-  generado: "2026-12-09 08:15 (Lima) — tarea automática",
+  generado: "2026-12-10 08:15 (Lima) — tarea automática",
   NEWS: [
-  { color:"#FF953A", viz:"invest", week:false,
-    title:"Inversión privada crecería 6,9% en 2027",
-    fig:"6,9%", figsub:"Proyección de inversión privada pese a El Niño; el PBI pasaría de 4,2% a 2,8%-3%",
-    cat:"ECONOMÍA", source:"Andina · 09/12/2026",
-    url:"https://andina.pe/agencia/noticia-carranza-inversion-privada-creceria-69-2027-pese-a-riesgos-economicos-y-climaticos-1103071.aspx" },
-  { color:"#E6299C", viz:"hire", week:false,
-    title:"Temporales: Sunafil pierde caso en el TFL",
-    fig:"3 años", figsub:"Plazo máximo del contrato por incremento de actividad; basta acreditar la causa",
-    cat:"RRHH", source:"Gestión · 08/12/2026",
-    url:"https://gestion.pe/economia/management-empleo/trabajadores-temporales-por-incremento-de-actividad-los-verdaderos-requisitos-para-justificar-esto-contratos-lo-que-dice-sunafil-y-el-tribunal-de-fiscalizacion-laboral-noticia/" },
-  { color:"#4C8DF6", viz:"gemini", week:false,
-    title:"Google lanza Nano Banana 3 para creatividades",
-    fig:"3-6 capas", figsub:"Separa una imagen en capas PNG, exporta fondos transparentes y llega a Google Ads",
-    cat:"IA", source:"Infobae · 09/12/2026",
-    url:"https://www.infobae.com/tecno/2026/12/09/google-lanzo-nano-banana-3-una-ia-que-separa-una-imagen-en-capas-y-exporta-fondos-transparentes/" },
-  { color:"#FF953A", viz:"building", week:false,
-    title:"Holi abre en Punta Hermosa y llega a 16 locales",
-    fig:"16 locales", figsub:"Ocho aperturas en 2026 para el supermercado en el sur de Lima",
-    cat:"CONSUMO", source:"Perú Retail · 08/12/2026",
-    url:"https://www.peru-retail.com/supermercados-holi-abre-una-nueva-tienda-en-un-distrito-costero-donde-se-ubica/" },
+  { color:"#FF953A", viz:"agro", week:false,
+    title:"Agroexportaciones podrían caer 17,2% en 2027",
+    fig:"-17,2%", figsub:"Escenario severo por El Niño: US$ 11.098 M; el central prevé -8,2% (Fresh Fruit)",
+    cat:"ECONOMÍA", source:"Gestión · 10/12/2026",
+    url:"https://gestion.pe/economia/el-nino-agroexportaciones-peruanas-podrian-caer-incluso-a-dos-digitos-en-2027-noticia/" },
+  { color:"#E6299C", viz:"training", week:false,
+    title:"Universitarios pierden terreno en empleo formal",
+    fig:"46,4%", figsub:"Empleo formal de egresados universitarios en 2025, frente a 53,1% en 2023; sueldo S/ 2.942",
+    cat:"RRHH", source:"Gestión · 10/12/2026",
+    url:"https://gestion.pe/economia/trabajadores-con-estudios-universitarios-pierden-terreno-en-mercado-laboral-formal-de-peru-que-los-aleja-noticia/" },
+  { color:"#F52055", viz:"gavel", week:false,
+    title:"Proyecto cambia el reparto de utilidades",
+    fig:"75% / 25%", figsub:"Propuesta: 75% por días laborados y 25% por sueldo, de forma progresiva en nueve años",
+    cat:"LEGAL", source:"Gestión · 10/12/2026",
+    url:"https://gestion.pe/economia/management-empleo/reparto-de-utilidades-a-trabajadores-podria-cambiar-que-se-debatira-en-el-congreso-noticia/" },
+  { color:"#10A37F", viz:"openai", week:false,
+    title:"OpenAI: la IA cambia el trabajo, no lo elimina",
+    fig:"Rediseño", figsub:"Su Chief People Officer pide rediseñar roles e incentivos, no solo adoptar tecnología",
+    cat:"IA", source:"RPP · 09/12/2026",
+    url:"https://rpp.pe/economia/empresas/openai-no-ve-una-destruccion-masiva-de-empleos-con-la-inteligencia-artificial-noticia-1722039" },
+  { color:"#FF953A", viz:"cart", week:false,
+    title:"Panetón: 36 millones de unidades en campaña",
+    fig:"36 M", figsub:"Ventas proyectadas por ASPAN, 9% más que en 2025; el mercado supera los S/ 752 M",
+    cat:"CONSUMO", source:"Gestión · 10/12/2026",
+    url:"https://gestion.pe/economia/empresas/mercado-de-panetones-factura-s752-millones-anuales-asi-avanzan-las-empresas-en-esta-navidad-pese-a-fenomeno-el-nino-noticia/" },
   ],
 
 
@@ -251,7 +256,7 @@ window.NOTICIERO = {
     crono:{ anio:2026, dias:[29,27,30,30,30,29,30,28,30,30,27,30] } }
 
 },
-  DATO: "Con <b>3 años de plazo</b> y el TFL a favor, tu cliente puede contratar temporales de campaña con respaldo: ofrécele pipeline de talento con sustento documentado.",
+  DATO: "Con <b>46,4%</b> de egresados universitarios en empleo formal, el mercado pide competencias: ofrece a tu cliente perfiles técnicos y de campaña con menor time-to-hire.",
 
 
 
