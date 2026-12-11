@@ -116,33 +116,33 @@
    RSS / portadas de sección de cada medio. Hasta 7 días solo como respaldo
    (y marcadas week:true). Fecha verificada abriendo la nota. */
 window.NOTICIERO = {
-  generado: "2026-12-10 08:15 (Lima) — tarea automática",
+  generado: "2026-12-11 08:10 (Lima) — tarea automática",
   NEWS: [
-  { color:"#FF953A", viz:"agro", week:false,
-    title:"Agroexportaciones podrían caer 17,2% en 2027",
-    fig:"-17,2%", figsub:"Escenario severo por El Niño: US$ 11.098 M; el central prevé -8,2% (Fresh Fruit)",
-    cat:"ECONOMÍA", source:"Gestión · 10/12/2026",
-    url:"https://gestion.pe/economia/el-nino-agroexportaciones-peruanas-podrian-caer-incluso-a-dos-digitos-en-2027-noticia/" },
-  { color:"#E6299C", viz:"training", week:false,
-    title:"Universitarios pierden terreno en empleo formal",
-    fig:"46,4%", figsub:"Empleo formal de egresados universitarios en 2025, frente a 53,1% en 2023; sueldo S/ 2.942",
-    cat:"RRHH", source:"Gestión · 10/12/2026",
-    url:"https://gestion.pe/economia/trabajadores-con-estudios-universitarios-pierden-terreno-en-mercado-laboral-formal-de-peru-que-los-aleja-noticia/" },
-  { color:"#F52055", viz:"gavel", week:false,
-    title:"Proyecto cambia el reparto de utilidades",
-    fig:"75% / 25%", figsub:"Propuesta: 75% por días laborados y 25% por sueldo, de forma progresiva en nueve años",
-    cat:"LEGAL", source:"Gestión · 10/12/2026",
-    url:"https://gestion.pe/economia/management-empleo/reparto-de-utilidades-a-trabajadores-podria-cambiar-que-se-debatira-en-el-congreso-noticia/" },
-  { color:"#10A37F", viz:"openai", week:false,
-    title:"OpenAI: la IA cambia el trabajo, no lo elimina",
-    fig:"Rediseño", figsub:"Su Chief People Officer pide rediseñar roles e incentivos, no solo adoptar tecnología",
-    cat:"IA", source:"RPP · 09/12/2026",
-    url:"https://rpp.pe/economia/empresas/openai-no-ve-una-destruccion-masiva-de-empleos-con-la-inteligencia-artificial-noticia-1722039" },
-  { color:"#FF953A", viz:"cart", week:false,
-    title:"Panetón: 36 millones de unidades en campaña",
-    fig:"36 M", figsub:"Ventas proyectadas por ASPAN, 9% más que en 2025; el mercado supera los S/ 752 M",
-    cat:"CONSUMO", source:"Gestión · 10/12/2026",
-    url:"https://gestion.pe/economia/empresas/mercado-de-panetones-factura-s752-millones-anuales-asi-avanzan-las-empresas-en-esta-navidad-pese-a-fenomeno-el-nino-noticia/" },
+  { color:"#FF953A", viz:"bank", week:false,
+    title:"BCRP mantiene tasa en 4,5% pese a inflación",
+    fig:"4,5%", figsub:"La inflación anual llegó a 6,3% en noviembre; el BCRP vigila El Niño y no descarta ajustes",
+    cat:"ECONOMÍA", source:"Gestión · 11/12/2026",
+    url:"https://gestion.pe/tu-dinero/bcrp-mantiene-su-tasa-pero-que-advertencia-hace-a-bancos-empresas-y-economistas-noticia/" },
+  { color:"#E6299C", viz:"people", week:false,
+    title:"La IA amenaza más los empleos de mujeres",
+    fig:"16% vs 3%", figsub:"Empleos en riesgo según la OIT: sectores con mayoría de mujeres frente a los de hombres",
+    cat:"RRHH", source:"Gestión · 11/12/2026",
+    url:"https://gestion.pe/g-de-gestion/reportaje/inteligencia-artificial-ia-amenaza-empleos-de-las-mujeres-noticia/" },
+  { color:"#F52055", viz:"calendar", week:false,
+    title:"Gobierno quiere mover feriados a lunes",
+    fig:"Lunes", figsub:"Feriados de martes a viernes pasarían a lunes, salvo Semana Santa, 28 de julio y Navidad",
+    cat:"LEGAL", source:"RPP · 10/12/2026",
+    url:"https://rpp.pe/economia/economia/ministro-juan-sheput-gobierno-presentara-proyecto-de-ley-para-mover-feriados-a-lunes-antes-de-que-acabe-el-ano-noticia-1722155" },
+  { color:"#C9D1D9", viz:"ai", week:false,
+    title:"Gates: ciberataques con IA serán semanales",
+    fig:"Semanal", figsub:"Frecuencia de incidentes que Bill Gates prevé para 2027 si los hackers usan modelos de IA",
+    cat:"IA", source:"Infobae · 11/12/2026",
+    url:"https://www.infobae.com/tecno/2026/12/11/bill-gates-advierte-que-los-ciberataques-ocurriran-todas-las-semanascon-el-avance-de-la-ia/" },
+  { color:"#FF953A", viz:"piggy", week:false,
+    title:"Grati y CTS irán a gastos básicos",
+    fig:"47%", figsub:"De hogares limeños usará CTS o grati ante el alza de precios; 9 de 10 buscan lo más barato",
+    cat:"CONSUMO", source:"Gestión · 11/12/2026",
+    url:"https://gestion.pe/economia/empresas/tres-de-cada-10-limenos-se-abastecen-de-alimentos-en-stock-ante-el-fen-que-productos-buscan-noticia/" },
   ],
 
 
@@ -256,7 +256,7 @@ window.NOTICIERO = {
     crono:{ anio:2026, dias:[29,27,30,30,30,29,30,28,30,30,27,30] } }
 
 },
-  DATO: "Con <b>46,4%</b> de egresados universitarios en empleo formal, el mercado pide competencias: ofrece a tu cliente perfiles técnicos y de campaña con menor time-to-hire.",
+  DATO: "Con <b>47%</b> de hogares usando grati y CTS para cubrir el alza de precios, tu cliente retail vende más con packs y promotores: ofrécele refuerzo de personal para campaña.",
 
 
 
