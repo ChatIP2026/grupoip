@@ -116,34 +116,34 @@
    RSS / portadas de sección de cada medio. Hasta 7 días solo como respaldo
    (y marcadas week:true). Fecha verificada abriendo la nota. */
 window.NOTICIERO = {
-  generado: "2026-12-11 08:10 (Lima) — tarea automática",
+  generado: "2026-12-14 08:10 (Lima) — tarea automática",
   NEWS: [
-  { color:"#FF953A", viz:"bank", week:false,
-    title:"BCRP mantiene tasa en 4,5% pese a inflación",
-    fig:"4,5%", figsub:"La inflación anual llegó a 6,3% en noviembre; el BCRP vigila El Niño y no descarta ajustes",
-    cat:"ECONOMÍA", source:"Gestión · 11/12/2026",
-    url:"https://gestion.pe/tu-dinero/bcrp-mantiene-su-tasa-pero-que-advertencia-hace-a-bancos-empresas-y-economistas-noticia/" },
-  { color:"#E6299C", viz:"people", week:false,
-    title:"La IA amenaza más los empleos de mujeres",
-    fig:"16% vs 3%", figsub:"Empleos en riesgo según la OIT: sectores con mayoría de mujeres frente a los de hombres",
-    cat:"RRHH", source:"Gestión · 11/12/2026",
-    url:"https://gestion.pe/g-de-gestion/reportaje/inteligencia-artificial-ia-amenaza-empleos-de-las-mujeres-noticia/" },
-  { color:"#F52055", viz:"calendar", week:false,
-    title:"Gobierno quiere mover feriados a lunes",
-    fig:"Lunes", figsub:"Feriados de martes a viernes pasarían a lunes, salvo Semana Santa, 28 de julio y Navidad",
-    cat:"LEGAL", source:"RPP · 10/12/2026",
-    url:"https://rpp.pe/economia/economia/ministro-juan-sheput-gobierno-presentara-proyecto-de-ley-para-mover-feriados-a-lunes-antes-de-que-acabe-el-ano-noticia-1722155" },
-  { color:"#C9D1D9", viz:"ai", week:false,
-    title:"Gates: ciberataques con IA serán semanales",
-    fig:"Semanal", figsub:"Frecuencia de incidentes que Bill Gates prevé para 2027 si los hackers usan modelos de IA",
-    cat:"IA", source:"Infobae · 11/12/2026",
-    url:"https://www.infobae.com/tecno/2026/12/11/bill-gates-advierte-que-los-ciberataques-ocurriran-todas-las-semanascon-el-avance-de-la-ia/" },
-  { color:"#FF953A", viz:"piggy", week:false,
-    title:"Grati y CTS irán a gastos básicos",
-    fig:"47%", figsub:"De hogares limeños usará CTS o grati ante el alza de precios; 9 de 10 buscan lo más barato",
-    cat:"CONSUMO", source:"Gestión · 11/12/2026",
-    url:"https://gestion.pe/economia/empresas/tres-de-cada-10-limenos-se-abastecen-de-alimentos-en-stock-ante-el-fen-que-productos-buscan-noticia/" },
-  ],
+  { color:"#FF953A", viz:"chart-down", week:false,
+    title:"Pesca tendría su mayor caída en 54 años",
+    fig:"-40%", figsub:"Contracción del sector pesca en 2026 según el IPE; la captura de anchoveta cae 80%",
+    cat:"ECONOMÍA", source:"Gestión · 14/12/2026",
+    url:"https://gestion.pe/economia/pesca-tendria-en-el-2026-su-mayor-caida-en-54-anos-actividad-en-peru-podria-recuperarse-en-2027-noticia/" },
+  { color:"#E6299C", viz:"search", week:false,
+    title:"RR. HH. contrata por habilidades, no por títulos",
+    fig:"66%", figsub:"Elige al candidato con mejores skills, no al de mayor potencial de aprendizaje (Bumeran)",
+    cat:"RRHH", source:"Gestión · 14/12/2026",
+    url:"https://gestion.pe/economia/contratar-personal-que-valoran-las-empresas-cuando-evaluan-candidatos-para-el-mismo-puesto-noticia/" },
+  { color:"#F52055", viz:"health", week:false,
+    title:"Emergencia sanitaria nacional por 90 días",
+    fig:"90 días", figsub:"El Minsa la declara en los 24 departamentos y el Callao por El Niño (DS 021-2026-SA)",
+    cat:"LEGAL", source:"Gestión · 14/12/2026",
+    url:"https://gestion.pe/peru/fen-minsa-declara-emergencia-sanitaria-a-nivel-nacional-ante-el-fenomeno-el-nino-2026-2027-noticia/" },
+  { color:"#D97757", viz:"claude", week:false,
+    title:"Amodei: la decisión final debe ser humana",
+    fig:"5 principios", figsub:"Amodei propone evaluar riesgos y auditar con externos antes de lanzar una IA",
+    cat:"IA", source:"Gestión · 14/12/2026",
+    url:"https://gestion.pe/tecnologia/dario-amodei-advierte-que-la-ia-es-impredecible-y-pide-priorizar-la-seguridad-noticia/" },
+  { color:"#FF953A", viz:"cart", week:false,
+    title:"Navidad: S/ 426 de gasto, pero más cautela",
+    fig:"S/ 426", figsub:"Gasto promedio previsto en Navidad; 36% gastará menos que en 2025 por El Niño",
+    cat:"CONSUMO", source:"Gestión · 14/12/2026",
+    url:"https://gestion.pe/economia/empresas/en-medio-de-el-nino-cual-es-el-desembolso-que-alistan-los-peruanos-para-navidad-y-ano-nuevo-noticia/" },
+    ],
 
 
 
@@ -256,7 +256,7 @@ window.NOTICIERO = {
     crono:{ anio:2026, dias:[29,27,30,30,30,29,30,28,30,30,27,30] } }
 
 },
-  DATO: "Con <b>47%</b> de hogares usando grati y CTS para cubrir el alza de precios, tu cliente retail vende más con packs y promotores: ofrécele refuerzo de personal para campaña.",
+  DATO: "Con <b>66%</b> de RR. HH. priorizando skills sobre títulos, tu cliente puede abrir su funnel de talento: ofrécele perfiles por habilidades y refuerzo de campaña antes del cierre de año.",
 
 
 
