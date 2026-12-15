@@ -116,33 +116,33 @@
    RSS / portadas de sección de cada medio. Hasta 7 días solo como respaldo
    (y marcadas week:true). Fecha verificada abriendo la nota. */
 window.NOTICIERO = {
-  generado: "2026-12-14 08:10 (Lima) — tarea automática",
+  generado: "2026-12-15 08:10 (Lima) — tarea automática",
   NEWS: [
-  { color:"#FF953A", viz:"chart-down", week:false,
-    title:"Pesca tendría su mayor caída en 54 años",
-    fig:"-40%", figsub:"Contracción del sector pesca en 2026 según el IPE; la captura de anchoveta cae 80%",
-    cat:"ECONOMÍA", source:"Gestión · 14/12/2026",
-    url:"https://gestion.pe/economia/pesca-tendria-en-el-2026-su-mayor-caida-en-54-anos-actividad-en-peru-podria-recuperarse-en-2027-noticia/" },
-  { color:"#E6299C", viz:"search", week:false,
-    title:"RR. HH. contrata por habilidades, no por títulos",
-    fig:"66%", figsub:"Elige al candidato con mejores skills, no al de mayor potencial de aprendizaje (Bumeran)",
+  { color:"#FF953A", viz:"bank", week:false,
+    title:"Gobierno evalúa alivio de crédito por El Niño",
+    fig:"6-8 meses", figsub:"La SNI pide plan financiero: garantías de capital de trabajo y reprogramar deudas",
+    cat:"ECONOMÍA", source:"Gestión · 15/12/2026",
+    url:"https://gestion.pe/economia/el-nino-gobierno-de-peru-evaluaria-facilidades-de-credito-para-empresas-afectadas-por-el-fenomeno-que-evalua-noticia/" },
+  { color:"#E6299C", viz:"bills", week:false,
+    title:"Construcción civil: alza de jornal desde enero",
+    fig:"+S/ 4", figsub:"Jornal diario del operario desde enero; oficiales +S/ 3,10 y peones +S/ 2,80",
     cat:"RRHH", source:"Gestión · 14/12/2026",
-    url:"https://gestion.pe/economia/contratar-personal-que-valoran-las-empresas-cuando-evaluan-candidatos-para-el-mismo-puesto-noticia/" },
-  { color:"#F52055", viz:"health", week:false,
-    title:"Emergencia sanitaria nacional por 90 días",
-    fig:"90 días", figsub:"El Minsa la declara en los 24 departamentos y el Callao por El Niño (DS 021-2026-SA)",
-    cat:"LEGAL", source:"Gestión · 14/12/2026",
-    url:"https://gestion.pe/peru/fen-minsa-declara-emergencia-sanitaria-a-nivel-nacional-ante-el-fenomeno-el-nino-2026-2027-noticia/" },
-  { color:"#D97757", viz:"claude", week:false,
-    title:"Amodei: la decisión final debe ser humana",
-    fig:"5 principios", figsub:"Amodei propone evaluar riesgos y auditar con externos antes de lanzar una IA",
-    cat:"IA", source:"Gestión · 14/12/2026",
-    url:"https://gestion.pe/tecnologia/dario-amodei-advierte-que-la-ia-es-impredecible-y-pide-priorizar-la-seguridad-noticia/" },
-  { color:"#FF953A", viz:"cart", week:false,
-    title:"Navidad: S/ 426 de gasto, pero más cautela",
-    fig:"S/ 426", figsub:"Gasto promedio previsto en Navidad; 36% gastará menos que en 2025 por El Niño",
+    url:"https://gestion.pe/economia/construccion-civil-trabajadores-recibiran-aumentos-salariales-desde-enero-de-cuanto-noticia/" },
+  { color:"#F52055", viz:"doc", week:false,
+    title:"Produce alista ley contra cierres municipales",
+    fig:"1 proyecto", figsub:"Simplificaría trámites y limitaría que los municipios frenen negocios vía ITSE",
+    cat:"LEGAL", source:"Gestión · 15/12/2026",
+    url:"https://gestion.pe/economia/municipalidades-y-empresas-se-alista-proyecto-de-ley-para-simplificar-tramites-y-evitar-que-gobiernos-locales-paralicen-negocios-noticia/" },
+  { color:"#4C8DF6", viz:"gemini", week:false,
+    title:"Gemini ya llama a negocios y reserva citas",
+    fig:"Gratis", figsub:"Google lanza un agente que llama, agenda servicios y compra por el usuario (aún sin Perú)",
+    cat:"IA", source:"Infobae · 15/12/2026",
+    url:"https://www.infobae.com/tecno/2026/12/15/google-lanza-un-agente-de-gemini-gratuito-capaz-de-llamar-a-negocios-reservar-citas-y-hacer-compras/" },
+  { color:"#FF953A", viz:"handshake", week:false,
+    title:"InRetail compraría Oechsle y Promart",
+    fig:"US$ 355 M", figsub:"Monto que aprobó el directorio para pasar ambas cadenas de Intercorp a InRetail",
     cat:"CONSUMO", source:"Gestión · 14/12/2026",
-    url:"https://gestion.pe/economia/empresas/en-medio-de-el-nino-cual-es-el-desembolso-que-alistan-los-peruanos-para-navidad-y-ano-nuevo-noticia/" },
+    url:"https://gestion.pe/economia/empresas/oechsle-y-promart-pasarian-a-inretail-directorio-aprueba-compra-de-acciones-por-us-355-millones-noticia/" },
     ],
 
 
@@ -256,7 +256,7 @@ window.NOTICIERO = {
     crono:{ anio:2026, dias:[29,27,30,30,30,29,30,28,30,30,27,30] } }
 
 },
-  DATO: "Con <b>66%</b> de RR. HH. priorizando skills sobre títulos, tu cliente puede abrir su funnel de talento: ofrécele perfiles por habilidades y refuerzo de campaña antes del cierre de año.",
+  DATO: "Con <b>US$ 355 M</b> en juego, InRetail reordena Oechsle y Promart: ofrece a esos equipos un pipeline de perfiles de tienda y logística para la campaña y el cierre de año.",
 
 
 
