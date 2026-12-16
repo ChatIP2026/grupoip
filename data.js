@@ -116,33 +116,28 @@
    RSS / portadas de sección de cada medio. Hasta 7 días solo como respaldo
    (y marcadas week:true). Fecha verificada abriendo la nota. */
 window.NOTICIERO = {
-  generado: "2026-12-15 08:10 (Lima) — tarea automática",
+  generado: "2026-12-16 08:10 (Lima) — tarea automática",
   NEWS: [
-  { color:"#FF953A", viz:"bank", week:false,
-    title:"Gobierno evalúa alivio de crédito por El Niño",
-    fig:"6-8 meses", figsub:"La SNI pide plan financiero: garantías de capital de trabajo y reprogramar deudas",
-    cat:"ECONOMÍA", source:"Gestión · 15/12/2026",
-    url:"https://gestion.pe/economia/el-nino-gobierno-de-peru-evaluaria-facilidades-de-credito-para-empresas-afectadas-por-el-fenomeno-que-evalua-noticia/" },
-  { color:"#E6299C", viz:"bills", week:false,
-    title:"Construcción civil: alza de jornal desde enero",
-    fig:"+S/ 4", figsub:"Jornal diario del operario desde enero; oficiales +S/ 3,10 y peones +S/ 2,80",
-    cat:"RRHH", source:"Gestión · 14/12/2026",
-    url:"https://gestion.pe/economia/construccion-civil-trabajadores-recibiran-aumentos-salariales-desde-enero-de-cuanto-noticia/" },
-  { color:"#F52055", viz:"doc", week:false,
-    title:"Produce alista ley contra cierres municipales",
-    fig:"1 proyecto", figsub:"Simplificaría trámites y limitaría que los municipios frenen negocios vía ITSE",
-    cat:"LEGAL", source:"Gestión · 15/12/2026",
-    url:"https://gestion.pe/economia/municipalidades-y-empresas-se-alista-proyecto-de-ley-para-simplificar-tramites-y-evitar-que-gobiernos-locales-paralicen-negocios-noticia/" },
-  { color:"#4C8DF6", viz:"gemini", week:false,
-    title:"Gemini ya llama a negocios y reserva citas",
-    fig:"Gratis", figsub:"Google lanza un agente que llama, agenda servicios y compra por el usuario (aún sin Perú)",
-    cat:"IA", source:"Infobae · 15/12/2026",
-    url:"https://www.infobae.com/tecno/2026/12/15/google-lanza-un-agente-de-gemini-gratuito-capaz-de-llamar-a-negocios-reservar-citas-y-hacer-compras/" },
-  { color:"#FF953A", viz:"handshake", week:false,
-    title:"InRetail compraría Oechsle y Promart",
-    fig:"US$ 355 M", figsub:"Monto que aprobó el directorio para pasar ambas cadenas de Intercorp a InRetail",
-    cat:"CONSUMO", source:"Gestión · 14/12/2026",
-    url:"https://gestion.pe/economia/empresas/oechsle-y-promart-pasarian-a-inretail-directorio-aprueba-compra-de-acciones-por-us-355-millones-noticia/" },
+  { color:"#FF953A", viz:"dollar", week:false,
+    title:"BCRP alerta por créditos en dólares",
+    fig:"55,2%", figsub:"Dolarización de créditos a corporativos y grandes empresas, desde 49,4%",
+    cat:"ECONOMÍA", source:"Gestión · 16/12/2026",
+    url:"https://gestion.pe/economia/empresas/bcrp-advierte-alto-riesgo-de-creditos-en-dolares-a-grandes-empresas-habra-vigilancia-noticia/" },
+  { color:"#E6299C", viz:"calendar", week:false,
+    title:"Feriados 2027: 16 fechas para planificar",
+    fig:"16", figsub:"Feriados nacionales 2027, con descanso remunerado y horas que no se recuperan",
+    cat:"RRHH", source:"Gestión · 16/12/2026",
+    url:"https://gestion.pe/peru/feriados-2027-lista-de-fechas-festivas-y-no-laborables-para-este-ano-noticia/" },
+  { color:"#C9D1D9", viz:"ai", week:false,
+    title:"Agentes de IA: nuevo riesgo en empresas",
+    fig:"70%", figsub:"De las extensiones de un agente de IA pedían más accesos de los necesarios",
+    cat:"IA", source:"Infobae · 16/12/2026",
+    url:"https://www.infobae.com/tecno/2026/12/16/cada-semana-las-empresas-en-mexico-reciben-casi-4000-ciberataques/" },
+  { color:"#FF953A", viz:"cart", week:false,
+    title:"Grupo EFE abrirá 25 tiendas en 2027",
+    fig:"25 tiendas", figsub:"Nuevos locales de electrodomésticos, sobre todo fuera de Lima; meta de S/ 2,200 M",
+    cat:"CONSUMO", source:"Gestión · 15/12/2026",
+    url:"https://gestion.pe/economia/empresas/grupo-efe-apunta-a-facturar-s-2200-millones-en-2027-que-papel-tendran-la-curacao-motocorp-y-efectibank-noticia/" },
     ],
 
 
@@ -256,7 +251,7 @@ window.NOTICIERO = {
     crono:{ anio:2026, dias:[29,27,30,30,30,29,30,28,30,30,27,30] } }
 
 },
-  DATO: "Con <b>US$ 355 M</b> en juego, InRetail reordena Oechsle y Promart: ofrece a esos equipos un pipeline de perfiles de tienda y logística para la campaña y el cierre de año.",
+  DATO: "Con <b>25 tiendas nuevas</b> de Grupo EFE en 2027, sobre todo fuera de Lima, ofrece a su operación un pipeline de vendedores y supervisores de tienda para cubrir la apertura.",
 
 
 
