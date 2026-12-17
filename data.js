@@ -116,28 +116,33 @@
    RSS / portadas de sección de cada medio. Hasta 7 días solo como respaldo
    (y marcadas week:true). Fecha verificada abriendo la nota. */
 window.NOTICIERO = {
-  generado: "2026-12-16 08:10 (Lima) — tarea automática",
+  generado: "2026-12-17 08:15 (Lima) — tarea automática",
   NEWS: [
-  { color:"#FF953A", viz:"dollar", week:false,
-    title:"BCRP alerta por créditos en dólares",
-    fig:"55,2%", figsub:"Dolarización de créditos a corporativos y grandes empresas, desde 49,4%",
-    cat:"ECONOMÍA", source:"Gestión · 16/12/2026",
-    url:"https://gestion.pe/economia/empresas/bcrp-advierte-alto-riesgo-de-creditos-en-dolares-a-grandes-empresas-habra-vigilancia-noticia/" },
-  { color:"#E6299C", viz:"calendar", week:false,
-    title:"Feriados 2027: 16 fechas para planificar",
-    fig:"16", figsub:"Feriados nacionales 2027, con descanso remunerado y horas que no se recuperan",
-    cat:"RRHH", source:"Gestión · 16/12/2026",
-    url:"https://gestion.pe/peru/feriados-2027-lista-de-fechas-festivas-y-no-laborables-para-este-ano-noticia/" },
-  { color:"#C9D1D9", viz:"ai", week:false,
-    title:"Agentes de IA: nuevo riesgo en empresas",
-    fig:"70%", figsub:"De las extensiones de un agente de IA pedían más accesos de los necesarios",
+  { color:"#FF953A", viz:"chart-down", week:false,
+    title:"PBI frena: solo 1,58% en octubre",
+    fig:"1,58%", figsub:"Crecimiento de octubre, desde 2,43%; caen minería, pesca y agro",
+    cat:"ECONOMÍA", source:"La República · 15/12/2026",
+    url:"https://larepublica.pe/economia/2026/12/15/economia-peruana-pierde-impulso-por-tercer-mes-consecutivo-crecio-solo-158-en-octubre-con-mineria-pesca-y-agro-en-caida-402825" },
+  { color:"#E6299C", viz:"money", week:false,
+    title:"Subempleo sube 7,3% en Lima",
+    fig:"1,77 M", figsub:"Trabajadores con ingresos bajo la canasta mínima: 27,6% de la PEA de Lima",
+    cat:"RRHH", source:"La República · 15/12/2026",
+    url:"https://larepublica.pe/economia/2026/12/15/subempleo-por-ingresos-aumenta-73-y-afecta-a-177-millones-de-trabajadores-en-lima-hnews-345135" },
+  { color:"#F52055", viz:"doc", week:false,
+    title:"Sunat endurece reactivar RUC dados de baja",
+    fig:"907", figsub:"De 4,445 RUC dados de baja en Lima (2019-2025) pidieron reactivarse",
+    cat:"LEGAL", source:"Gestión · 17/12/2026",
+    url:"https://gestion.pe/peru/reactivar-un-ruc-dado-de-baja-ahora-sera-mas-dificil-que-nuevos-requisitos-exigira-la-sunat-noticia/" },
+  { color:"#10A37F", viz:"openai", week:false,
+    title:"Altman: IA desplazará atención al cliente",
+    fig:"Primero", figsub:"Atención al cliente, primer puesto en ser desplazado por la IA, según el CEO de OpenAI",
     cat:"IA", source:"Infobae · 16/12/2026",
-    url:"https://www.infobae.com/tecno/2026/12/16/cada-semana-las-empresas-en-mexico-reciben-casi-4000-ciberataques/" },
-  { color:"#FF953A", viz:"cart", week:false,
-    title:"Grupo EFE abrirá 25 tiendas en 2027",
-    fig:"25 tiendas", figsub:"Nuevos locales de electrodomésticos, sobre todo fuera de Lima; meta de S/ 2,200 M",
-    cat:"CONSUMO", source:"Gestión · 15/12/2026",
-    url:"https://gestion.pe/economia/empresas/grupo-efe-apunta-a-facturar-s-2200-millones-en-2027-que-papel-tendran-la-curacao-motocorp-y-efectibank-noticia/" },
+    url:"https://www.infobae.com/tecno/2026/12/17/por-que-la-ia-reemplazara-primero-a-los-trabajadores-de-atencion-al-cliente-segun-sam-altman/" },
+  { color:"#FF953A", viz:"alert", week:false,
+    title:"Belleza falsificada mueve S/ 1.600 M",
+    fig:"15%", figsub:"Mercado ilegal de belleza e higiene frente al formal; S/ 1.600 M al año (CCL)",
+    cat:"CONSUMO", source:"RPP · 16/12/2026",
+    url:"https://rpp.pe/economia/economia/productos-de-belleza-falsificados-mueven-s-1600-millones-en-peru-shampoos-perfumes-y-maquillaje-son-los-mas-adulterados-noticia-1723041" },
     ],
 
 
@@ -251,7 +256,7 @@ window.NOTICIERO = {
     crono:{ anio:2026, dias:[29,27,30,30,30,29,30,28,30,30,27,30] } }
 
 },
-  DATO: "Con <b>25 tiendas nuevas</b> de Grupo EFE en 2027, sobre todo fuera de Lima, ofrece a su operación un pipeline de vendedores y supervisores de tienda para cubrir la apertura.",
+  DATO: "Con <b>1,77 M</b> de subempleados en Lima, hay talento disponible: ofrece a tus leads un shortlist rápido de perfiles evaluados para cubrir vacantes sin perder performance.",
 
 
 
