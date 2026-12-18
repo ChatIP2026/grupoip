@@ -116,33 +116,33 @@
    RSS / portadas de sección de cada medio. Hasta 7 días solo como respaldo
    (y marcadas week:true). Fecha verificada abriendo la nota. */
 window.NOTICIERO = {
-  generado: "2026-12-17 08:15 (Lima) — tarea automática",
+  generado: "2026-12-18 08:10 (Lima) — tarea automática",
   NEWS: [
-  { color:"#FF953A", viz:"chart-down", week:false,
-    title:"PBI frena: solo 1,58% en octubre",
-    fig:"1,58%", figsub:"Crecimiento de octubre, desde 2,43%; caen minería, pesca y agro",
-    cat:"ECONOMÍA", source:"La República · 15/12/2026",
-    url:"https://larepublica.pe/economia/2026/12/15/economia-peruana-pierde-impulso-por-tercer-mes-consecutivo-crecio-solo-158-en-octubre-con-mineria-pesca-y-agro-en-caida-402825" },
-  { color:"#E6299C", viz:"money", week:false,
-    title:"Subempleo sube 7,3% en Lima",
-    fig:"1,77 M", figsub:"Trabajadores con ingresos bajo la canasta mínima: 27,6% de la PEA de Lima",
-    cat:"RRHH", source:"La República · 15/12/2026",
-    url:"https://larepublica.pe/economia/2026/12/15/subempleo-por-ingresos-aumenta-73-y-afecta-a-177-millones-de-trabajadores-en-lima-hnews-345135" },
-  { color:"#F52055", viz:"doc", week:false,
-    title:"Sunat endurece reactivar RUC dados de baja",
-    fig:"907", figsub:"De 4,445 RUC dados de baja en Lima (2019-2025) pidieron reactivarse",
+  { color:"#FF953A", viz:"mining", week:false,
+    title:"Inversión minera crece 39,4% en 2026",
+    fig:"US$ 6.295 M", figsub:"Inversión minera de enero a octubre; exploración y equipamiento aún caen",
+    cat:"ECONOMÍA", source:"La República · 16/12/2026",
+    url:"https://larepublica.pe/economia/2026/12/16/inversion-minera-crece-394-en-peru-pero-exploracion-y-equipamiento-todavia-registran-caidas-hnews-1410864" },
+  { color:"#E6299C", viz:"hire", week:false,
+    title:"Solo 5 de 100 empleos aceptan sin experiencia",
+    fig:"5,3%", figsub:"Convocatorias para universitarios sin experiencia; 40,2% pide 3 años o más (CAPPES)",
+    cat:"RRHH", source:"Gestión · 17/12/2026",
+    url:"https://gestion.pe/economia/management-empleo/solo-5-de-100-convocatorias-laborales-aceptan-a-profesionales-sin-experiencia-noticia/" },
+  { color:"#F52055", viz:"piggy", week:false,
+    title:"AFP: 1 M de afiliados pueden cambiar comisión",
+    fig:"1 M", figsub:"Aportantes con comisión por flujo pueden migrar a comisión por saldo hasta el 14/05/2027",
     cat:"LEGAL", source:"Gestión · 17/12/2026",
-    url:"https://gestion.pe/peru/reactivar-un-ruc-dado-de-baja-ahora-sera-mas-dificil-que-nuevos-requisitos-exigira-la-sunat-noticia/" },
-  { color:"#10A37F", viz:"openai", week:false,
-    title:"Altman: IA desplazará atención al cliente",
-    fig:"Primero", figsub:"Atención al cliente, primer puesto en ser desplazado por la IA, según el CEO de OpenAI",
-    cat:"IA", source:"Infobae · 16/12/2026",
-    url:"https://www.infobae.com/tecno/2026/12/17/por-que-la-ia-reemplazara-primero-a-los-trabajadores-de-atencion-al-cliente-segun-sam-altman/" },
-  { color:"#FF953A", viz:"alert", week:false,
-    title:"Belleza falsificada mueve S/ 1.600 M",
-    fig:"15%", figsub:"Mercado ilegal de belleza e higiene frente al formal; S/ 1.600 M al año (CCL)",
-    cat:"CONSUMO", source:"RPP · 16/12/2026",
-    url:"https://rpp.pe/economia/economia/productos-de-belleza-falsificados-mueven-s-1600-millones-en-peru-shampoos-perfumes-y-maquillaje-son-los-mas-adulterados-noticia-1723041" },
+    url:"https://gestion.pe/tu-dinero/afp-desde-hoy-un-millon-de-afiliados-pueden-evitar-que-les-descuente-de-su-sueldo-quienes-noticia/" },
+  { color:"#C9D1D9", viz:"ai", week:false,
+    title:"Mistral lanza dos modelos de IA abiertos",
+    fig:"2 modelos", figsub:"Mistral 5 Nano y Flash: se instalan en servidores propios, gratis salvo grandes empresas",
+    cat:"IA", source:"Infobae · 18/12/2026",
+    url:"https://www.infobae.com/tecno/2026/12/18/mistral-lanzo-dos-modelos-de-ia-abiertos-para-competir-con-los-chinos/" },
+  { color:"#FF953A", viz:"cart", week:false,
+    title:"Tambo llega a 1,000 tiendas en Perú",
+    fig:"1,000", figsub:"Locales de Tambo tras sumar más de 200 aperturas al año en 2025 y 2026",
+    cat:"CONSUMO", source:"Gestión · 17/12/2026",
+    url:"https://gestion.pe/economia/empresas/tambo-la-cadena-de-tiendas-de-conveniencia-de-lindcorp-alcanza-las-1000-tiendas-tras-sumar-230-locales-a-su-red-noticia/" },
     ],
 
 
@@ -256,7 +256,7 @@ window.NOTICIERO = {
     crono:{ anio:2026, dias:[29,27,30,30,30,29,30,28,30,30,27,30] } }
 
 },
-  DATO: "Con <b>1,77 M</b> de subempleados en Lima, hay talento disponible: ofrece a tus leads un shortlist rápido de perfiles evaluados para cubrir vacantes sin perder performance.",
+  DATO: "Con <b>5,3%</b> de convocatorias abiertas a quien no tiene experiencia, ofrece a tus leads un pipeline de talento junior pre-evaluado: cubren vacantes de retail con performance y menor costo.",
 
 
 
