@@ -116,33 +116,33 @@
    RSS / portadas de sección de cada medio. Hasta 7 días solo como respaldo
    (y marcadas week:true). Fecha verificada abriendo la nota. */
 window.NOTICIERO = {
-  generado: "2026-12-18 08:10 (Lima) — tarea automática",
+  generado: "2026-12-21 08:10 (Lima) — tarea automática",
   NEWS: [
-  { color:"#FF953A", viz:"mining", week:false,
-    title:"Inversión minera crece 39,4% en 2026",
-    fig:"US$ 6.295 M", figsub:"Inversión minera de enero a octubre; exploración y equipamiento aún caen",
-    cat:"ECONOMÍA", source:"La República · 16/12/2026",
-    url:"https://larepublica.pe/economia/2026/12/16/inversion-minera-crece-394-en-peru-pero-exploracion-y-equipamiento-todavia-registran-caidas-hnews-1410864" },
-  { color:"#E6299C", viz:"hire", week:false,
-    title:"Solo 5 de 100 empleos aceptan sin experiencia",
-    fig:"5,3%", figsub:"Convocatorias para universitarios sin experiencia; 40,2% pide 3 años o más (CAPPES)",
-    cat:"RRHH", source:"Gestión · 17/12/2026",
-    url:"https://gestion.pe/economia/management-empleo/solo-5-de-100-convocatorias-laborales-aceptan-a-profesionales-sin-experiencia-noticia/" },
-  { color:"#F52055", viz:"piggy", week:false,
-    title:"AFP: 1 M de afiliados pueden cambiar comisión",
-    fig:"1 M", figsub:"Aportantes con comisión por flujo pueden migrar a comisión por saldo hasta el 14/05/2027",
-    cat:"LEGAL", source:"Gestión · 17/12/2026",
-    url:"https://gestion.pe/tu-dinero/afp-desde-hoy-un-millon-de-afiliados-pueden-evitar-que-les-descuente-de-su-sueldo-quienes-noticia/" },
-  { color:"#C9D1D9", viz:"ai", week:false,
-    title:"Mistral lanza dos modelos de IA abiertos",
-    fig:"2 modelos", figsub:"Mistral 5 Nano y Flash: se instalan en servidores propios, gratis salvo grandes empresas",
-    cat:"IA", source:"Infobae · 18/12/2026",
-    url:"https://www.infobae.com/tecno/2026/12/18/mistral-lanzo-dos-modelos-de-ia-abiertos-para-competir-con-los-chinos/" },
-  { color:"#FF953A", viz:"cart", week:false,
-    title:"Tambo llega a 1,000 tiendas en Perú",
-    fig:"1,000", figsub:"Locales de Tambo tras sumar más de 200 aperturas al año en 2025 y 2026",
-    cat:"CONSUMO", source:"Gestión · 17/12/2026",
-    url:"https://gestion.pe/economia/empresas/tambo-la-cadena-de-tiendas-de-conveniencia-de-lindcorp-alcanza-las-1000-tiendas-tras-sumar-230-locales-a-su-red-noticia/" },
+  { color:"#FF953A", viz:"chart-down", week:true,
+    title:"BCRP recorta el PBI 2026 a 3%",
+    fig:"3%", figsub:"Proyección de crecimiento 2026 (antes 3,2%) por El Niño; inflación cerraría en 6,8%",
+    cat:"ECONOMÍA", source:"La República · 18/12/2026",
+    url:"https://larepublica.pe/economia/2026/12/18/bcrp-reduce-proyeccion-de-crecimiento-del-peru-a-3-para-2026-por-mayor-impacto-de-el-nino-hnews-1748826" },
+  { color:"#E6299C", viz:"shield", week:false,
+    title:"Control biométrico: multa de 15 UIT",
+    fig:"15 UIT", figsub:"Sanción a una notaría por exigir huella dactilar existiendo un registro manual alternativo",
+    cat:"RRHH", source:"Gestión · 21/12/2026",
+    url:"https://gestion.pe/economia/control-de-asistencia-laboral-cuando-exigir-la-huella-dactilar-y-similares-podria-generar-multas-a-las-empresas-noticia/" },
+  { color:"#F52055", viz:"calendar", week:false,
+    title:"CTS: se acaba el retiro libre en 10 días",
+    fig:"10 días", figsub:"Vence la ley 32322 y no se prorrogó; depósitos CTS bajaron de S/ 21,000 M a S/ 8,764 M",
+    cat:"LEGAL", source:"Gestión · 21/12/2026",
+    url:"https://gestion.pe/tu-dinero/cts-personas-aceleran-retiros-antes-de-candado-en-2027-a-quienes-se-restringira-noticia/" },
+  { color:"#10A37F", viz:"openai", week:false,
+    title:"Agentes de IA compran sin tope de gasto",
+    fig:"0 topes", figsub:"Ni OpenAI ni Google permiten fijar un límite de gasto a las compras de sus agentes",
+    cat:"IA", source:"Infobae · 21/12/2026",
+    url:"https://www.infobae.com/tecno/2026/12/21/como-limitar-lo-que-un-agente-de-ia-puede-comprar-con-la-tarjeta-de-credito/" },
+  { color:"#FF953A", viz:"card", week:false,
+    title:"Navidad: fallas de pago frenan ventas",
+    fig:"4 claves", figsub:"Un solo medio de pago puede costar ventas en los días previos a Navidad",
+    cat:"CONSUMO", source:"Gestión · 21/12/2026",
+    url:"https://gestion.pe/economia/empresas/compras-navidenas-cuanto-pueden-perder-los-negocios-por-fallas-en-sus-sistemas-de-pago-noticia/" },
     ],
 
 
@@ -256,7 +256,7 @@ window.NOTICIERO = {
     crono:{ anio:2026, dias:[29,27,30,30,30,29,30,28,30,30,27,30] } }
 
 },
-  DATO: "Con <b>5,3%</b> de convocatorias abiertas a quien no tiene experiencia, ofrece a tus leads un pipeline de talento junior pre-evaluado: cubren vacantes de retail con performance y menor costo.",
+  DATO: "Con <b>10 días</b> para que termine el retiro libre de la CTS, ofrece a tus leads un plan de planilla: explica el nuevo candado y propón payroll con coaching de ahorro para su equipo.",
 
 
 
