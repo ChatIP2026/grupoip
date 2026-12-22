@@ -116,33 +116,33 @@
    RSS / portadas de sección de cada medio. Hasta 7 días solo como respaldo
    (y marcadas week:true). Fecha verificada abriendo la nota. */
 window.NOTICIERO = {
-  generado: "2026-12-21 08:10 (Lima) — tarea automática",
+  generado: "2026-12-22 08:10 (Lima) — tarea automática",
   NEWS: [
-  { color:"#FF953A", viz:"chart-down", week:true,
-    title:"BCRP recorta el PBI 2026 a 3%",
-    fig:"3%", figsub:"Proyección de crecimiento 2026 (antes 3,2%) por El Niño; inflación cerraría en 6,8%",
-    cat:"ECONOMÍA", source:"La República · 18/12/2026",
-    url:"https://larepublica.pe/economia/2026/12/18/bcrp-reduce-proyeccion-de-crecimiento-del-peru-a-3-para-2026-por-mayor-impacto-de-el-nino-hnews-1748826" },
-  { color:"#E6299C", viz:"shield", week:false,
-    title:"Control biométrico: multa de 15 UIT",
-    fig:"15 UIT", figsub:"Sanción a una notaría por exigir huella dactilar existiendo un registro manual alternativo",
+  { color:"#FF953A", viz:"invest", week:false,
+    title:"Industria: 45% renovaría maquinaria en 2027",
+    fig:"45,3%", figsub:"De 152 industriales (SNI) invertiría en maquinaria; 35,8% en capacitar a su personal",
+    cat:"ECONOMÍA", source:"Gestión · 22/12/2026",
+    url:"https://gestion.pe/economia/industria-en-peru-el-45-de-empresas-renovaria-su-maquinaria-en-2027-que-otras-inversiones-vienen-noticia/" },
+  { color:"#E6299C", viz:"legal", week:false,
+    title:"Caída de ventas no habilita suspensión perfecta",
+    fig:"DS 025", figsub:"El decreto del MTPE exige imposibilidad física de operar por El Niño, no solo menos ventas",
     cat:"RRHH", source:"Gestión · 21/12/2026",
-    url:"https://gestion.pe/economia/control-de-asistencia-laboral-cuando-exigir-la-huella-dactilar-y-similares-podria-generar-multas-a-las-empresas-noticia/" },
-  { color:"#F52055", viz:"calendar", week:false,
-    title:"CTS: se acaba el retiro libre en 10 días",
-    fig:"10 días", figsub:"Vence la ley 32322 y no se prorrogó; depósitos CTS bajaron de S/ 21,000 M a S/ 8,764 M",
-    cat:"LEGAL", source:"Gestión · 21/12/2026",
-    url:"https://gestion.pe/tu-dinero/cts-personas-aceleran-retiros-antes-de-candado-en-2027-a-quienes-se-restringira-noticia/" },
-  { color:"#10A37F", viz:"openai", week:false,
-    title:"Agentes de IA compran sin tope de gasto",
-    fig:"0 topes", figsub:"Ni OpenAI ni Google permiten fijar un límite de gasto a las compras de sus agentes",
-    cat:"IA", source:"Infobae · 21/12/2026",
-    url:"https://www.infobae.com/tecno/2026/12/21/como-limitar-lo-que-un-agente-de-ia-puede-comprar-con-la-tarjeta-de-credito/" },
-  { color:"#FF953A", viz:"card", week:false,
-    title:"Navidad: fallas de pago frenan ventas",
-    fig:"4 claves", figsub:"Un solo medio de pago puede costar ventas en los días previos a Navidad",
-    cat:"CONSUMO", source:"Gestión · 21/12/2026",
-    url:"https://gestion.pe/economia/empresas/compras-navidenas-cuanto-pueden-perder-los-negocios-por-fallas-en-sus-sistemas-de-pago-noticia/" },
+    url:"https://gestion.pe/economia/management-empleo/si-caen-las-ventas-por-el-nino-la-empresa-podra-aplicar-la-suspension-perfecta-de-labores-noticia/" },
+  { color:"#F52055", viz:"tax", week:false,
+    title:"Sunat flexibiliza el IGV de 8% en restaurantes",
+    fig:"1,700 UIT", figsub:"Tope de ventas anuales del grupo económico para mantener el IGV reducido",
+    cat:"LEGAL", source:"Gestión · 22/12/2026",
+    url:"https://gestion.pe/economia/hoteles-y-restaurantes-quienes-podran-mantener-el-igv-de-8-tras-nuevo-informe-de-sunat-noticia/" },
+  { color:"#C9D1D9", viz:"ai", week:false,
+    title:"Empresas de IA emitirían US$ 1 billón en deuda",
+    fig:"US$ 1 billón", figsub:"Deuda para centros de datos y chips en 2027; encarecería el crédito de todas las empresas",
+    cat:"IA", source:"Gestión · 22/12/2026",
+    url:"https://gestion.pe/g-de-gestion/reportaje/empresas-de-ia-emitirian-casi-us-1-billon-en-deuda-en-2027-noticia/" },
+  { color:"#FF953A", viz:"cart", week:false,
+    title:"Maquinarias sube su meta a 5,500 autos",
+    fig:"5,500", figsub:"Meta al cierre de 2026 (antes 5,300), con el mercado automotor creciendo cerca de 43%",
+    cat:"CONSUMO", source:"Gestión · 22/12/2026",
+    url:"https://gestion.pe/economia/empresas/maquinarias-sube-su-meta-de-ventas-y-alista-plan-2027-que-marcas-y-regiones-evalua-noticia/" },
     ],
 
 
@@ -256,7 +256,7 @@ window.NOTICIERO = {
     crono:{ anio:2026, dias:[29,27,30,30,30,29,30,28,30,30,27,30] } }
 
 },
-  DATO: "Con <b>10 días</b> para que termine el retiro libre de la CTS, ofrece a tus leads un plan de planilla: explica el nuevo candado y propón payroll con coaching de ahorro para su equipo.",
+  DATO: "Con <b>45,3%</b> de industriales listos para renovar maquinaria en 2027, abre pipeline con plantas: propón operarios y técnicos temporales para la instalación y capacitación del personal.",
 
 
 
