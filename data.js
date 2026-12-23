@@ -116,33 +116,33 @@
    RSS / portadas de sección de cada medio. Hasta 7 días solo como respaldo
    (y marcadas week:true). Fecha verificada abriendo la nota. */
 window.NOTICIERO = {
-  generado: "2026-12-22 08:10 (Lima) — tarea automática",
+  generado: "2026-12-23 08:20 (Lima) — tarea automática",
   NEWS: [
-  { color:"#FF953A", viz:"invest", week:false,
-    title:"Industria: 45% renovaría maquinaria en 2027",
-    fig:"45,3%", figsub:"De 152 industriales (SNI) invertiría en maquinaria; 35,8% en capacitar a su personal",
+  { color:"#FF953A", viz:"bars-up", week:false,
+    title:"Pese a El Niño, 20 de 24 regiones crecerían",
+    fig:"20 de 24", figsub:"Regiones cerrarían 2026 en positivo; 14 crecerían más de 3% (IPE)",
     cat:"ECONOMÍA", source:"Gestión · 22/12/2026",
-    url:"https://gestion.pe/economia/industria-en-peru-el-45-de-empresas-renovaria-su-maquinaria-en-2027-que-otras-inversiones-vienen-noticia/" },
-  { color:"#E6299C", viz:"legal", week:false,
-    title:"Caída de ventas no habilita suspensión perfecta",
-    fig:"DS 025", figsub:"El decreto del MTPE exige imposibilidad física de operar por El Niño, no solo menos ventas",
-    cat:"RRHH", source:"Gestión · 21/12/2026",
-    url:"https://gestion.pe/economia/management-empleo/si-caen-las-ventas-por-el-nino-la-empresa-podra-aplicar-la-suspension-perfecta-de-labores-noticia/" },
-  { color:"#F52055", viz:"tax", week:false,
-    title:"Sunat flexibiliza el IGV de 8% en restaurantes",
-    fig:"1,700 UIT", figsub:"Tope de ventas anuales del grupo económico para mantener el IGV reducido",
-    cat:"LEGAL", source:"Gestión · 22/12/2026",
-    url:"https://gestion.pe/economia/hoteles-y-restaurantes-quienes-podran-mantener-el-igv-de-8-tras-nuevo-informe-de-sunat-noticia/" },
-  { color:"#C9D1D9", viz:"ai", week:false,
-    title:"Empresas de IA emitirían US$ 1 billón en deuda",
-    fig:"US$ 1 billón", figsub:"Deuda para centros de datos y chips en 2027; encarecería el crédito de todas las empresas",
-    cat:"IA", source:"Gestión · 22/12/2026",
-    url:"https://gestion.pe/g-de-gestion/reportaje/empresas-de-ia-emitirian-casi-us-1-billon-en-deuda-en-2027-noticia/" },
-  { color:"#FF953A", viz:"cart", week:false,
-    title:"Maquinarias sube su meta a 5,500 autos",
-    fig:"5,500", figsub:"Meta al cierre de 2026 (antes 5,300), con el mercado automotor creciendo cerca de 43%",
-    cat:"CONSUMO", source:"Gestión · 22/12/2026",
-    url:"https://gestion.pe/economia/empresas/maquinarias-sube-su-meta-de-ventas-y-alista-plan-2027-que-marcas-y-regiones-evalua-noticia/" },
+    url:"https://gestion.pe/economia/pese-a-el-nino-20-de-24-regiones-del-peru-crecerian-en-2026-repetirian-el-plato-en-2027-noticia/" },
+  { color:"#E6299C", viz:"bills", week:false,
+    title:"Sueldo en Lima: cuarta caída real seguida",
+    fig:"S/ 2,328", figsub:"Ingreso promedio en Lima; en términos reales cayó 1,5% por la inflación (INEI)",
+    cat:"RRHH", source:"Gestión · 22/12/2026",
+    url:"https://gestion.pe/economia/sueldos-en-lima-ingreso-promedio-mensual-alcanzo-los-s-23284-en-noviembre-pero-golpe-por-alza-de-precios-no-se-hizo-esperar-noticia/" },
+  { color:"#F52055", viz:"calendar", week:false,
+    title:"El Niño: podrán postergar impuestos y créditos",
+    fig:"9-12 meses", figsub:"Plazo para reprogramar créditos Impulso MyPerú, con gracia parcial de hasta 3 meses",
+    cat:"LEGAL", source:"Infobae · 22/12/2026",
+    url:"https://www.infobae.com/peru/2026/12/23/empresas-afectadas-por-el-fenomeno-el-nino-podran-postergar-el-pago-de-impuestos-y-reprogramar-sus-creditos/" },
+  { color:"#C9D1D9", viz:"clock", week:false,
+    title:"Oracle: jornadas de 100 horas por la IA",
+    fig:"100 h", figsub:"Semanales, según empleados de Oracle por la IA; el burnout se trata como falla personal",
+    cat:"IA", source:"Infobae · 22/12/2026",
+    url:"https://www.infobae.com/tecno/2026/12/22/no-les-importa-si-mueres-en-una-llamada-empleados-de-oracle-reportan-alta-presion-laboral-por-la-ia/" },
+  { color:"#FF953A", viz:"chart-down", week:false,
+    title:"Bodegas del norte: ventas navideñas -15%",
+    fig:"-15%", figsub:"Caída de ventas en Navidad por alza de precios del Niño; frescos pierden 40% en volumen",
+    cat:"CONSUMO", source:"Gestión · 23/12/2026",
+    url:"https://gestion.pe/economia/bodegas-del-norte-cerrarian-la-campana-navidena-con-una-caida-de-15-en-ventas-noticia/" }
     ],
 
 
@@ -256,7 +256,7 @@ window.NOTICIERO = {
     crono:{ anio:2026, dias:[29,27,30,30,30,29,30,28,30,30,27,30] } }
 
 },
-  DATO: "Con <b>45,3%</b> de industriales listos para renovar maquinaria en 2027, abre pipeline con plantas: propón operarios y técnicos temporales para la instalación y capacitación del personal.",
+  DATO: "Con <b>-15%</b> de ventas en bodegas del norte y sueldos reales a la baja, ofrece a retailers y distribuidores personal temporal de campaña y reemplazos de verano, con costo variable.",
 
 
 
