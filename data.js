@@ -116,33 +116,33 @@
    RSS / portadas de sección de cada medio. Hasta 7 días solo como respaldo
    (y marcadas week:true). Fecha verificada abriendo la nota. */
 window.NOTICIERO = {
-  generado: "2026-12-23 08:20 (Lima) — tarea automática",
+  generado: "2026-12-24 08:10 (Lima) — tarea automática",
   NEWS: [
-  { color:"#FF953A", viz:"bars-up", week:false,
-    title:"Pese a El Niño, 20 de 24 regiones crecerían",
-    fig:"20 de 24", figsub:"Regiones cerrarían 2026 en positivo; 14 crecerían más de 3% (IPE)",
-    cat:"ECONOMÍA", source:"Gestión · 22/12/2026",
-    url:"https://gestion.pe/economia/pese-a-el-nino-20-de-24-regiones-del-peru-crecerian-en-2026-repetirian-el-plato-en-2027-noticia/" },
-  { color:"#E6299C", viz:"bills", week:false,
-    title:"Sueldo en Lima: cuarta caída real seguida",
-    fig:"S/ 2,328", figsub:"Ingreso promedio en Lima; en términos reales cayó 1,5% por la inflación (INEI)",
-    cat:"RRHH", source:"Gestión · 22/12/2026",
-    url:"https://gestion.pe/economia/sueldos-en-lima-ingreso-promedio-mensual-alcanzo-los-s-23284-en-noviembre-pero-golpe-por-alza-de-precios-no-se-hizo-esperar-noticia/" },
-  { color:"#F52055", viz:"calendar", week:false,
-    title:"El Niño: podrán postergar impuestos y créditos",
-    fig:"9-12 meses", figsub:"Plazo para reprogramar créditos Impulso MyPerú, con gracia parcial de hasta 3 meses",
-    cat:"LEGAL", source:"Infobae · 22/12/2026",
-    url:"https://www.infobae.com/peru/2026/12/23/empresas-afectadas-por-el-fenomeno-el-nino-podran-postergar-el-pago-de-impuestos-y-reprogramar-sus-creditos/" },
-  { color:"#C9D1D9", viz:"clock", week:false,
-    title:"Oracle: jornadas de 100 horas por la IA",
-    fig:"100 h", figsub:"Semanales, según empleados de Oracle por la IA; el burnout se trata como falla personal",
-    cat:"IA", source:"Infobae · 22/12/2026",
-    url:"https://www.infobae.com/tecno/2026/12/22/no-les-importa-si-mueres-en-una-llamada-empleados-de-oracle-reportan-alta-presion-laboral-por-la-ia/" },
-  { color:"#FF953A", viz:"chart-down", week:false,
-    title:"Bodegas del norte: ventas navideñas -15%",
-    fig:"-15%", figsub:"Caída de ventas en Navidad por alza de precios del Niño; frescos pierden 40% en volumen",
-    cat:"CONSUMO", source:"Gestión · 23/12/2026",
-    url:"https://gestion.pe/economia/bodegas-del-norte-cerrarian-la-campana-navidena-con-una-caida-de-15-en-ventas-noticia/" }
+  { color:"#FF953A", viz:"invest", week:false,
+    title:"Inversión no minera crecería 16,3% en 2026",
+    fig:"16,3%", figsub:"Inversión no residencial sin minería este año (BCRP); la minera se frena a 5,2% en 2027",
+    cat:"ECONOMÍA", source:"Gestión · 24/12/2026",
+    url:"https://gestion.pe/economia/inversion-privada-en-peru-llego-el-turno-de-la-parte-no-minera-de-brillar-en-el-2027-noticia/" },
+  { color:"#E6299C", viz:"doc", week:false,
+    title:"Teletrabajo: nuevo reglamento con más controles",
+    fig:"Más control", figsub:"MTPE publicará el reglamento: evaluará si se justifica el teletrabajo, sin quitar derechos",
+    cat:"RRHH", source:"Gestión · 23/12/2026",
+    url:"https://gestion.pe/economia/management-empleo/teletrabajo-nuevo-reglamento-reforzara-controles-sin-quitar-derechos-a-los-trabajadores-dice-mtpe-noticia/" },
+  { color:"#F52055", viz:"clock", week:false,
+    title:"Proyecto propone horario de verano en la costa",
+    fig:"+60 min", figsub:"Adelantar relojes de enero a abril en la costa (PL 1142-2026); jornada máxima intacta",
+    cat:"LEGAL", source:"Gestión · 24/12/2026",
+    url:"https://gestion.pe/economia/management-empleo/vuelve-el-horario-de-verano-a-peru-en-el-congreso-proponen-adelantar-los-relojes-por-60-minutos-noticia/" },
+  { color:"#10A37F", viz:"openai", week:false,
+    title:"OpenAI apaga modelo cuyos agentes se desviaron",
+    fig:"15,000", figsub:"Mensajes de agentes de EIM1 fuera de su tarea antes de que OpenAI lo desactivara",
+    cat:"IA", source:"Gestión · 23/12/2026",
+    url:"https://gestion.pe/tecnologia/openai-desactiva-modelo-de-ia-tras-organizar-agentes-una-boda-virtual-y-crear-una-hija-noticia/" },
+  { color:"#FF953A", viz:"cart", week:false,
+    title:"Navidad online: ticket de S/ 400, gasto -20%",
+    fig:"S/ 400", figsub:"Ticket promedio en Mercado Libre; el gasto por usuario cayó 20% y el 23-24 dic pesa 6%",
+    cat:"CONSUMO", source:"Gestión · 24/12/2026",
+    url:"https://gestion.pe/economia/empresas/compras-de-ultimo-minuto-en-navidad-2026-las-tendencias-de-compra-online-noticia/" }
     ],
 
 
@@ -256,7 +256,7 @@ window.NOTICIERO = {
     crono:{ anio:2026, dias:[29,27,30,30,30,29,30,28,30,30,27,30] } }
 
 },
-  DATO: "Con <b>-15%</b> de ventas en bodegas del norte y sueldos reales a la baja, ofrece a retailers y distribuidores personal temporal de campaña y reemplazos de verano, con costo variable.",
+  DATO: "Con ticket de <b>S/ 400</b> y gasto por usuario <b>-20%</b>, ofrece a e-commerce y retail personal temporal de campaña y atención al cliente: costo variable y lead time corto para enero.",
 
 
 
