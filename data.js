@@ -116,33 +116,28 @@
    RSS / portadas de sección de cada medio. Hasta 7 días solo como respaldo
    (y marcadas week:true). Fecha verificada abriendo la nota. */
 window.NOTICIERO = {
-  generado: "2026-12-24 08:10 (Lima) — tarea automática",
+  generado: "2026-12-25 08:30 (Lima) — tarea automática",
   NEWS: [
-  { color:"#FF953A", viz:"invest", week:false,
-    title:"Inversión no minera crecería 16,3% en 2026",
-    fig:"16,3%", figsub:"Inversión no residencial sin minería este año (BCRP); la minera se frena a 5,2% en 2027",
-    cat:"ECONOMÍA", source:"Gestión · 24/12/2026",
-    url:"https://gestion.pe/economia/inversion-privada-en-peru-llego-el-turno-de-la-parte-no-minera-de-brillar-en-el-2027-noticia/" },
-  { color:"#E6299C", viz:"doc", week:false,
-    title:"Teletrabajo: nuevo reglamento con más controles",
-    fig:"Más control", figsub:"MTPE publicará el reglamento: evaluará si se justifica el teletrabajo, sin quitar derechos",
-    cat:"RRHH", source:"Gestión · 23/12/2026",
-    url:"https://gestion.pe/economia/management-empleo/teletrabajo-nuevo-reglamento-reforzara-controles-sin-quitar-derechos-a-los-trabajadores-dice-mtpe-noticia/" },
-  { color:"#F52055", viz:"clock", week:false,
-    title:"Proyecto propone horario de verano en la costa",
-    fig:"+60 min", figsub:"Adelantar relojes de enero a abril en la costa (PL 1142-2026); jornada máxima intacta",
-    cat:"LEGAL", source:"Gestión · 24/12/2026",
-    url:"https://gestion.pe/economia/management-empleo/vuelve-el-horario-de-verano-a-peru-en-el-congreso-proponen-adelantar-los-relojes-por-60-minutos-noticia/" },
-  { color:"#10A37F", viz:"openai", week:false,
-    title:"OpenAI apaga modelo cuyos agentes se desviaron",
-    fig:"15,000", figsub:"Mensajes de agentes de EIM1 fuera de su tarea antes de que OpenAI lo desactivara",
-    cat:"IA", source:"Gestión · 23/12/2026",
-    url:"https://gestion.pe/tecnologia/openai-desactiva-modelo-de-ia-tras-organizar-agentes-una-boda-virtual-y-crear-una-hija-noticia/" },
-  { color:"#FF953A", viz:"cart", week:false,
-    title:"Navidad online: ticket de S/ 400, gasto -20%",
-    fig:"S/ 400", figsub:"Ticket promedio en Mercado Libre; el gasto por usuario cayó 20% y el 23-24 dic pesa 6%",
-    cat:"CONSUMO", source:"Gestión · 24/12/2026",
-    url:"https://gestion.pe/economia/empresas/compras-de-ultimo-minuto-en-navidad-2026-las-tendencias-de-compra-online-noticia/" }
+  { color:"#FF953A", viz:"agro", week:false,
+    title:"El Niño recorta hasta 40% la uva pisquera",
+    fig:"-20% a -40%", figsub:"Caída estimada de la producción de uvas pisqueras en Ica por oídio, plagas y calor",
+    cat:"ECONOMÍA", source:"Andina · 25/12/2026",
+    url:"https://andina.pe/agencia/noticia-ica-nino-plagas-y-calor-reducen-entre-20-y-40-produccion-uvas-pisqueras-1105059.aspx" },
+  { color:"#E6299C", viz:"people", week:false,
+    title:"72% de empresas ya tiene política DEI",
+    fig:"72%", figsub:"Líderes con política DEI formal o en marcha (55% en 2025); el reto es medir resultados",
+    cat:"RRHH", source:"Gestión · 25/12/2026",
+    url:"https://gestion.pe/economia/siete-de-cada-10-empresas-en-peru-tienen-politicas-en-tres-areas-clave-que-preparan-para-2027-noticia/" },
+  { color:"#4C8DF6", viz:"gemini", week:false,
+    title:"Geminiforce lleva Salesforce a Gmail y Docs",
+    fig:"CRM + IA", figsub:"Gemini consulta cuentas, oportunidades y contactos de Salesforce desde Google Workspace",
+    cat:"IA", source:"Infobae · 25/12/2026",
+    url:"https://www.infobae.com/tecno/2026/12/25/que-es-geminiforce-ahora-la-ia-de-google-integra-los-datos-de-clientes-de-salesforce-en-workspace/" },
+  { color:"#FF953A", viz:"building", week:false,
+    title:"Honor abrirá cuatro tiendas en Perú en 2027",
+    fig:"23 tiendas", figsub:"Red actual de Honor (8 aperturas en 2026); suma 4 en 2027, con Alpha Store enfocada en IA",
+    cat:"CONSUMO", source:"Gestión · 25/12/2026",
+    url:"https://gestion.pe/economia/empresas/honor-ya-tiene-23-tiendas-en-peru-y-va-por-mas-el-formato-que-alista-para-el-2027-noticia/" }
     ],
 
 
@@ -256,7 +251,7 @@ window.NOTICIERO = {
     crono:{ anio:2026, dias:[29,27,30,30,30,29,30,28,30,30,27,30] } }
 
 },
-  DATO: "Con ticket de <b>S/ 400</b> y gasto por usuario <b>-20%</b>, ofrece a e-commerce y retail personal temporal de campaña y atención al cliente: costo variable y lead time corto para enero.",
+  DATO: "Con <b>72%</b> de empresas con política DEI y el reto de medirla, ofrece a RRHH un servicio de selección inclusiva con indicadores: target de diversidad, pipeline y performance trazables.",
 
 
 
