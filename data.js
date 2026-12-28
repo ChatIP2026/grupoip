@@ -116,28 +116,28 @@
    RSS / portadas de sección de cada medio. Hasta 7 días solo como respaldo
    (y marcadas week:true). Fecha verificada abriendo la nota. */
 window.NOTICIERO = {
-  generado: "2026-12-25 08:30 (Lima) — tarea automática",
+  generado: "2026-12-28 08:05 (Lima) — tarea automática",
   NEWS: [
-  { color:"#FF953A", viz:"agro", week:false,
-    title:"El Niño recorta hasta 40% la uva pisquera",
-    fig:"-20% a -40%", figsub:"Caída estimada de la producción de uvas pisqueras en Ica por oídio, plagas y calor",
-    cat:"ECONOMÍA", source:"Andina · 25/12/2026",
-    url:"https://andina.pe/agencia/noticia-ica-nino-plagas-y-calor-reducen-entre-20-y-40-produccion-uvas-pisqueras-1105059.aspx" },
-  { color:"#E6299C", viz:"people", week:false,
-    title:"72% de empresas ya tiene política DEI",
-    fig:"72%", figsub:"Líderes con política DEI formal o en marcha (55% en 2025); el reto es medir resultados",
-    cat:"RRHH", source:"Gestión · 25/12/2026",
-    url:"https://gestion.pe/economia/siete-de-cada-10-empresas-en-peru-tienen-politicas-en-tres-areas-clave-que-preparan-para-2027-noticia/" },
-  { color:"#4C8DF6", viz:"gemini", week:false,
-    title:"Geminiforce lleva Salesforce a Gmail y Docs",
-    fig:"CRM + IA", figsub:"Gemini consulta cuentas, oportunidades y contactos de Salesforce desde Google Workspace",
-    cat:"IA", source:"Infobae · 25/12/2026",
-    url:"https://www.infobae.com/tecno/2026/12/25/que-es-geminiforce-ahora-la-ia-de-google-integra-los-datos-de-clientes-de-salesforce-en-workspace/" },
-  { color:"#FF953A", viz:"building", week:false,
-    title:"Honor abrirá cuatro tiendas en Perú en 2027",
-    fig:"23 tiendas", figsub:"Red actual de Honor (8 aperturas en 2026); suma 4 en 2027, con Alpha Store enfocada en IA",
-    cat:"CONSUMO", source:"Gestión · 25/12/2026",
-    url:"https://gestion.pe/economia/empresas/honor-ya-tiene-23-tiendas-en-peru-y-va-por-mas-el-formato-que-alista-para-el-2027-noticia/" }
+  { color:"#FF953A", viz:"alert", week:false,
+    title:"Sistema eléctrico en emergencia hasta mayo",
+    fig:"5 meses", figsub:"DS 034-2026-EM: emergencia del 1 ene al 31 may 2027 por el calor de El Niño",
+    cat:"ECONOMÍA", source:"Gestión · 28/12/2026",
+    url:"https://gestion.pe/economia/sistema-electrico-de-peru-en-emergencia-se-oficializa-anuncio-y-estas-son-las-medidas-noticia/" },
+  { color:"#E6299C", viz:"shield", week:false,
+    title:"Sunafil vigilará medidas laborales por El Niño",
+    fig:"Fiscaliza", figsub:"Revisará vacaciones, licencias y suspensión perfecta; habrá canal de denuncias anónimas",
+    cat:"RRHH", source:"Gestión · 26/12/2026",
+    url:"https://gestion.pe/economia/empresas/sunafil-vigilara-que-empresas-no-vulneren-derechos-laborales-ante-el-nino-dice-mtpe-noticia/" },
+  { color:"#9AA4B2", viz:"ai", week:false,
+    title:"Meta paga más de US$ 100 M al año por noticias",
+    fig:"US$ 100 M+", figsub:"Gasto anual de Meta en licencias de noticias para su IA, según una demanda judicial",
+    cat:"IA", source:"Infobae · 28/12/2026",
+    url:"https://www.infobae.com/tecno/2026/12/28/meta-paga-mas-de-usd-100-millones-al-ano-por-licenciar-noticias-para-ia-segun-una-demanda-judicial/" },
+  { color:"#E6299C", viz:"clock", week:true,
+    title:"Estado trabajaría de 7 a. m. a 3 p. m. en 2027",
+    fig:"7:00-15:00", figsub:"Horario del sector público desde el 1 ene 2027 en zonas de calor; falta el decreto",
+    cat:"RRHH", source:"Gestión · 22/12/2026",
+    url:"https://gestion.pe/economia/management-empleo/sector-publico-con-nuevo-horario-laborara-de-7-de-la-manana-a-3-de-la-tarde-desde-2027-por-altas-temperaturas-noticia/" }
     ],
 
 
@@ -251,7 +251,7 @@ window.NOTICIERO = {
     crono:{ anio:2026, dias:[29,27,30,30,30,29,30,28,30,30,27,30] } }
 
 },
-  DATO: "Con <b>72%</b> de empresas con política DEI y el reto de medirla, ofrece a RRHH un servicio de selección inclusiva con indicadores: target de diversidad, pipeline y performance trazables.",
+  DATO: "Con <b>5 meses</b> de emergencia eléctrica y Sunafil auditando medidas por El Niño, ofrece a tus clientes apoyo en planilla y compliance laboral: turnos, licencias y reporting al día.",
 
 
 
