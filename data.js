@@ -116,28 +116,33 @@
    RSS / portadas de sección de cada medio. Hasta 7 días solo como respaldo
    (y marcadas week:true). Fecha verificada abriendo la nota. */
 window.NOTICIERO = {
-  generado: "2026-12-28 08:05 (Lima) — tarea automática",
+  generado: "2026-12-29 08:10 (Lima) — tarea automática",
   NEWS: [
-  { color:"#FF953A", viz:"alert", week:false,
-    title:"Sistema eléctrico en emergencia hasta mayo",
-    fig:"5 meses", figsub:"DS 034-2026-EM: emergencia del 1 ene al 31 may 2027 por el calor de El Niño",
+  { color:"#FF953A", viz:"ship", week:false,
+    title:"Chancay supera a Paita en contenedores",
+    fig:"372 mil TEU", figsub:"Chancay, 2.º puerto: 372,138 TEU ene-oct, sobre Paita (308,486)",
     cat:"ECONOMÍA", source:"Gestión · 28/12/2026",
-    url:"https://gestion.pe/economia/sistema-electrico-de-peru-en-emergencia-se-oficializa-anuncio-y-estas-son-las-medidas-noticia/" },
-  { color:"#E6299C", viz:"shield", week:false,
-    title:"Sunafil vigilará medidas laborales por El Niño",
-    fig:"Fiscaliza", figsub:"Revisará vacaciones, licencias y suspensión perfecta; habrá canal de denuncias anónimas",
-    cat:"RRHH", source:"Gestión · 26/12/2026",
-    url:"https://gestion.pe/economia/empresas/sunafil-vigilara-que-empresas-no-vulneren-derechos-laborales-ante-el-nino-dice-mtpe-noticia/" },
-  { color:"#9AA4B2", viz:"ai", week:false,
-    title:"Meta paga más de US$ 100 M al año por noticias",
-    fig:"US$ 100 M+", figsub:"Gasto anual de Meta en licencias de noticias para su IA, según una demanda judicial",
-    cat:"IA", source:"Infobae · 28/12/2026",
-    url:"https://www.infobae.com/tecno/2026/12/28/meta-paga-mas-de-usd-100-millones-al-ano-por-licenciar-noticias-para-ia-segun-una-demanda-judicial/" },
-  { color:"#E6299C", viz:"clock", week:true,
-    title:"Estado trabajaría de 7 a. m. a 3 p. m. en 2027",
-    fig:"7:00-15:00", figsub:"Horario del sector público desde el 1 ene 2027 en zonas de calor; falta el decreto",
-    cat:"RRHH", source:"Gestión · 22/12/2026",
-    url:"https://gestion.pe/economia/management-empleo/sector-publico-con-nuevo-horario-laborara-de-7-de-la-manana-a-3-de-la-tarde-desde-2027-por-altas-temperaturas-noticia/" }
+    url:"https://gestion.pe/economia/puerto-de-chancay-se-aleja-cada-vez-mas-de-paita-y-se-aferra-al-segundo-lugar-segun-data-de-comexperu-como-cerraria-el-ano-noticia/" },
+  { color:"#E6299C", viz:"analysis", week:false,
+    title:"Shadow AI: trabajadores usan IA sin control",
+    fig:"59%", figsub:"de trabajadores cree que saber IA debe subir el sueldo; solo 29% de firmas lo aplica",
+    cat:"RRHH", source:"Gestión · 29/12/2026",
+    url:"https://gestion.pe/economia/empresas/prohibir-la-ia-empresas-peruanas-optan-por-licencias-pagadas-frente-al-riesgo-del-shadow-ai-noticia/" },
+  { color:"#F52055", viz:"piggy", week:false,
+    title:"Aporte por consumo arranca el 1 de enero",
+    fig:"1%", figsub:"de compras con boleta electrónica irá al ahorro previsional; tope S/ 700",
+    cat:"LEGAL", source:"Infobae · 29/12/2026",
+    url:"https://www.infobae.com/peru/2026/12/29/reforma-previsional-2027-las-fechas-clave-y-cambios-que-deben-conocer-los-afiliados-de-afp-y-onp/" },
+  { color:"#9AA4B2", viz:"layoff", week:false,
+    title:"Endava recortará 1,300 empleos por la IA",
+    fig:"1,300", figsub:"Empleos que recortará hasta el año fiscal 2027; con centros en 4 países de LatAm",
+    cat:"IA", source:"Infobae · 29/12/2026",
+    url:"https://www.infobae.com/tecno/2026/12/29/la-ia-cobra-mas-empleos-endava-con-sedes-en-latinoamerica-despedira-a-1300-empleados/" },
+  { color:"#FF953A", viz:"building", week:false,
+    title:"Los Olivos tendrá mall de S/ 300 millones",
+    fig:"S/ 300 M", figsub:"Central Plaza abriría en nov 2027; ya ejecutó S/ 150 M, con 40-50 marcas en mira",
+    cat:"CONSUMO", source:"Gestión · 29/12/2026",
+    url:"https://gestion.pe/economia/empresas/central-plaza-los-olivos-primer-mall-del-distrito-en-recta-final-se-revelan-tiendas-ancla-noticia/" }
     ],
 
 
@@ -251,7 +256,7 @@ window.NOTICIERO = {
     crono:{ anio:2026, dias:[29,27,30,30,30,29,30,28,30,30,27,30] } }
 
 },
-  DATO: "Con <b>5 meses</b> de emergencia eléctrica y Sunafil auditando medidas por El Niño, ofrece a tus clientes apoyo en planilla y compliance laboral: turnos, licencias y reporting al día.",
+  DATO: "Mall de S/ 300 M en Los Olivos y 40-50 marcas por contratar: ofrece a los retailers un pipeline de selección masiva para apertura y capacita en IA para evitar el shadow AI.",
 
 
 
