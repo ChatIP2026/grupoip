@@ -116,33 +116,28 @@
    RSS / portadas de sección de cada medio. Hasta 7 días solo como respaldo
    (y marcadas week:true). Fecha verificada abriendo la nota. */
 window.NOTICIERO = {
-  generado: "2026-12-29 08:10 (Lima) — tarea automática",
+  generado: "2026-12-30 08:10 (Lima) — tarea automática",
   NEWS: [
-  { color:"#FF953A", viz:"ship", week:false,
-    title:"Chancay supera a Paita en contenedores",
-    fig:"372 mil TEU", figsub:"Chancay, 2.º puerto: 372,138 TEU ene-oct, sobre Paita (308,486)",
-    cat:"ECONOMÍA", source:"Gestión · 28/12/2026",
-    url:"https://gestion.pe/economia/puerto-de-chancay-se-aleja-cada-vez-mas-de-paita-y-se-aferra-al-segundo-lugar-segun-data-de-comexperu-como-cerraria-el-ano-noticia/" },
-  { color:"#E6299C", viz:"analysis", week:false,
-    title:"Shadow AI: trabajadores usan IA sin control",
-    fig:"59%", figsub:"de trabajadores cree que saber IA debe subir el sueldo; solo 29% de firmas lo aplica",
-    cat:"RRHH", source:"Gestión · 29/12/2026",
-    url:"https://gestion.pe/economia/empresas/prohibir-la-ia-empresas-peruanas-optan-por-licencias-pagadas-frente-al-riesgo-del-shadow-ai-noticia/" },
-  { color:"#F52055", viz:"piggy", week:false,
-    title:"Aporte por consumo arranca el 1 de enero",
-    fig:"1%", figsub:"de compras con boleta electrónica irá al ahorro previsional; tope S/ 700",
-    cat:"LEGAL", source:"Infobae · 29/12/2026",
-    url:"https://www.infobae.com/peru/2026/12/29/reforma-previsional-2027-las-fechas-clave-y-cambios-que-deben-conocer-los-afiliados-de-afp-y-onp/" },
-  { color:"#9AA4B2", viz:"layoff", week:false,
-    title:"Endava recortará 1,300 empleos por la IA",
-    fig:"1,300", figsub:"Empleos que recortará hasta el año fiscal 2027; con centros en 4 países de LatAm",
-    cat:"IA", source:"Infobae · 29/12/2026",
-    url:"https://www.infobae.com/tecno/2026/12/29/la-ia-cobra-mas-empleos-endava-con-sedes-en-latinoamerica-despedira-a-1300-empleados/" },
-  { color:"#FF953A", viz:"building", week:false,
-    title:"Los Olivos tendrá mall de S/ 300 millones",
-    fig:"S/ 300 M", figsub:"Central Plaza abriría en nov 2027; ya ejecutó S/ 150 M, con 40-50 marcas en mira",
+  { color:"#FF953A", viz:"target", week:false,
+    title:"Produce impulsa industria naval y drones",
+    fig:"3 motores", figsub:"Metalmecánica de alta tecnología, naval con HHI y cabotaje, según el ministro Requejo",
+    cat:"ECONOMÍA", source:"Gestión · 30/12/2026",
+    url:"https://gestion.pe/economia/peru-quiere-abrir-camino-a-3-nuevas-industrias-y-apostar-por-planta-de-ensamblaje-este-es-el-plan-de-produce-noticia/" },
+  { color:"#F52055", viz:"tax", week:false,
+    title:"UIT 2027 sube a S/ 5,700",
+    fig:"S/ 5,700", figsub:"S/ 200 más que en 2026; rige desde el 1 de enero (DS 325-2026-EF)",
+    cat:"LEGAL", source:"Andina · 30/12/2026",
+    url:"https://andina.pe/agencia/noticia-gobierno-establece-valor-de-uit-2027-s-5700-1105547.aspx" },
+  { color:"#4C8DF6", viz:"gemini", week:false,
+    title:"Google Cloud: 94% de empresas usa IA",
+    fig:"94%", figsub:"de grandes y medianas empresas ya usa IA; Rímac opera más de 100 agentes",
+    cat:"IA", source:"Gestión · 29/12/2026",
+    url:"https://gestion.pe/g-de-gestion/reportaje/google-cloud-anticipa-el-siguiente-paso-de-la-ia-agentes-que-entienden-al-cliente-y-personalizan-servicios-noticia/" },
+  { color:"#FF953A", viz:"cart", week:false,
+    title:"Retail 2027: El Niño frena el crecimiento",
+    fig:"4%", figsub:"crecimiento estimado del retail en 2027, frente a más de 6% en 2026, según la CCL",
     cat:"CONSUMO", source:"Gestión · 29/12/2026",
-    url:"https://gestion.pe/economia/empresas/central-plaza-los-olivos-primer-mall-del-distrito-en-recta-final-se-revelan-tiendas-ancla-noticia/" }
+    url:"https://gestion.pe/economia/empresas/fen-empieza-a-impactar-en-flujo-a-centros-comerciales-y-negocios-puerta-a-calle-los-pronosticos-noticia/" }
     ],
 
 
@@ -256,7 +251,7 @@ window.NOTICIERO = {
     crono:{ anio:2026, dias:[29,27,30,30,30,29,30,28,30,30,27,30] } }
 
 },
-  DATO: "Mall de S/ 300 M en Los Olivos y 40-50 marcas por contratar: ofrece a los retailers un pipeline de selección masiva para apertura y capacita en IA para evitar el shadow AI.",
+  DATO: "Retail crecería solo 4% en 2027 y las multas se calculan con la nueva UIT: ofrece a tus clientes dotación flexible para campañas y un check de compliance laboral.",
 
 
 
