@@ -116,28 +116,28 @@
    RSS / portadas de sección de cada medio. Hasta 7 días solo como respaldo
    (y marcadas week:true). Fecha verificada abriendo la nota. */
 window.NOTICIERO = {
-  generado: "2026-12-30 08:10 (Lima) — tarea automática",
+  generado: "2026-12-31 08:04 (Lima) — tarea automática",
   NEWS: [
-  { color:"#FF953A", viz:"target", week:false,
-    title:"Produce impulsa industria naval y drones",
-    fig:"3 motores", figsub:"Metalmecánica de alta tecnología, naval con HHI y cabotaje, según el ministro Requejo",
-    cat:"ECONOMÍA", source:"Gestión · 30/12/2026",
-    url:"https://gestion.pe/economia/peru-quiere-abrir-camino-a-3-nuevas-industrias-y-apostar-por-planta-de-ensamblaje-este-es-el-plan-de-produce-noticia/" },
-  { color:"#F52055", viz:"tax", week:false,
-    title:"UIT 2027 sube a S/ 5,700",
-    fig:"S/ 5,700", figsub:"S/ 200 más que en 2026; rige desde el 1 de enero (DS 325-2026-EF)",
-    cat:"LEGAL", source:"Andina · 30/12/2026",
-    url:"https://andina.pe/agencia/noticia-gobierno-establece-valor-de-uit-2027-s-5700-1105547.aspx" },
-  { color:"#4C8DF6", viz:"gemini", week:false,
-    title:"Google Cloud: 94% de empresas usa IA",
-    fig:"94%", figsub:"de grandes y medianas empresas ya usa IA; Rímac opera más de 100 agentes",
-    cat:"IA", source:"Gestión · 29/12/2026",
-    url:"https://gestion.pe/g-de-gestion/reportaje/google-cloud-anticipa-el-siguiente-paso-de-la-ia-agentes-que-entienden-al-cliente-y-personalizan-servicios-noticia/" },
-  { color:"#FF953A", viz:"cart", week:false,
-    title:"Retail 2027: El Niño frena el crecimiento",
-    fig:"4%", figsub:"crecimiento estimado del retail en 2027, frente a más de 6% en 2026, según la CCL",
-    cat:"CONSUMO", source:"Gestión · 29/12/2026",
-    url:"https://gestion.pe/economia/empresas/fen-empieza-a-impactar-en-flujo-a-centros-comerciales-y-negocios-puerta-a-calle-los-pronosticos-noticia/" }
+  { color:"#FF953A", viz:"bank", week:false,
+    title:"Ley 32760 posterga el ajuste fiscal a 2031",
+    fig:"2031", figsub:"nuevo plazo para bajar el déficit fiscal a 1% del PBI; se suspende el tope al gasto",
+    cat:"ECONOMÍA", source:"La República · 30/12/2026",
+    url:"https://larepublica.pe/economia/2026/12/30/gobierno-posterga-hasta-2031-la-reduccion-del-deficit-fiscal-al-1-y-amplia-margen-para-gastar-hnews-2806170" },
+  { color:"#E6299C", viz:"clock", week:false,
+    title:"Horario 7 a. m. a 3 p. m. ya es oficial",
+    fig:"411", figsub:"distritos en 14 regiones, incluye Lima y Callao; DS 168-2026-PCM rige de enero a marzo de 2027",
+    cat:"RRHH", source:"Infobae · 31/12/2026",
+    url:"https://www.infobae.com/peru/2026/12/31/nuevo-horario-laboral-de-7-a-m-a-3-p-m-es-oficial-incluye-lima-metropolitana-y-el-callao-y-distritos-de-estas-71-provincias/" },
+  { color:"#C9D1D9", viz:"grok", week:false,
+    title:"Musk y Anthropic: pleito por datos de IA",
+    fig:"SpaceX", figsub:"Musk dice que él cortó el acceso a Claude; el NYT afirma que se usó para entrenar a Grok",
+    cat:"IA", source:"Infobae · 30/12/2026",
+    url:"https://www.infobae.com/tecno/2026/12/31/elon-musk-responde-a-la-polemica-entre-grok-y-claude-ellos-no-nos-cortaron-el-acceso-fui-yo/" },
+  { color:"#FF953A", viz:"building", week:false,
+    title:"Metro llega a 70 supermercados en Perú",
+    fig:"70 tiendas", figsub:"Cencosud suma seis aperturas en 2026 con un nuevo Metro",
+    cat:"CONSUMO", source:"Perú Retail · 30/12/2026",
+    url:"https://www.peru-retail.com/metro-inaugura-nueva-tienda-y-alcanza-los-70-supermercados-en-peru-donde-se-ubica/" }
     ],
 
 
@@ -251,7 +251,7 @@ window.NOTICIERO = {
     crono:{ anio:2026, dias:[29,27,30,30,30,29,30,28,30,30,27,30] } }
 
 },
-  DATO: "Retail crecería solo 4% en 2027 y las multas se calculan con la nueva UIT: ofrece a tus clientes dotación flexible para campañas y un check de compliance laboral.",
+  DATO: "Estado a 7 a. m.–3 p. m. desde enero por El Niño: ofrece a tus clientes dotación temporal para turnos ajustados y un check de compliance laboral antes de la campaña de verano.",
 
 
 
