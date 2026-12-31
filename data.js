@@ -125,7 +125,7 @@ window.NOTICIERO = {
     url:"https://larepublica.pe/economia/2026/12/30/gobierno-posterga-hasta-2031-la-reduccion-del-deficit-fiscal-al-1-y-amplia-margen-para-gastar-hnews-2806170" },
   { color:"#E6299C", viz:"clock", week:false,
     title:"Horario 7 a. m. a 3 p. m. ya es oficial",
-    fig:"411", figsub:"distritos en 14 regiones, incluye Lima y Callao; DS 168-2026-PCM rige de enero a marzo de 2027",
+    fig:"411", figsub:"distritos en 14 regiones, con Lima y Callao; DS 168-2026-PCM rige ene-mar 2027",
     cat:"RRHH", source:"Infobae · 31/12/2026",
     url:"https://www.infobae.com/peru/2026/12/31/nuevo-horario-laboral-de-7-a-m-a-3-p-m-es-oficial-incluye-lima-metropolitana-y-el-callao-y-distritos-de-estas-71-provincias/" },
   { color:"#C9D1D9", viz:"grok", week:false,
