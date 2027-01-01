@@ -116,28 +116,28 @@
    RSS / portadas de sección de cada medio. Hasta 7 días solo como respaldo
    (y marcadas week:true). Fecha verificada abriendo la nota. */
 window.NOTICIERO = {
-  generado: "2026-12-31 08:04 (Lima) — tarea automática",
+  generado: "2027-01-01 08:10 (Lima) — tarea automática",
   NEWS: [
-  { color:"#FF953A", viz:"bank", week:false,
-    title:"Ley 32760 posterga el ajuste fiscal a 2031",
-    fig:"2031", figsub:"nuevo plazo para bajar el déficit fiscal a 1% del PBI; se suspende el tope al gasto",
-    cat:"ECONOMÍA", source:"La República · 30/12/2026",
-    url:"https://larepublica.pe/economia/2026/12/30/gobierno-posterga-hasta-2031-la-reduccion-del-deficit-fiscal-al-1-y-amplia-margen-para-gastar-hnews-2806170" },
-  { color:"#E6299C", viz:"clock", week:false,
-    title:"Horario 7 a. m. a 3 p. m. ya es oficial",
-    fig:"411", figsub:"distritos en 14 regiones, con Lima y Callao; DS 168-2026-PCM rige ene-mar 2027",
-    cat:"RRHH", source:"Infobae · 31/12/2026",
-    url:"https://www.infobae.com/peru/2026/12/31/nuevo-horario-laboral-de-7-a-m-a-3-p-m-es-oficial-incluye-lima-metropolitana-y-el-callao-y-distritos-de-estas-71-provincias/" },
-  { color:"#C9D1D9", viz:"grok", week:false,
-    title:"Musk y Anthropic: pleito por datos de IA",
-    fig:"SpaceX", figsub:"Musk dice que él cortó el acceso a Claude; el NYT afirma que se usó para entrenar a Grok",
-    cat:"IA", source:"Infobae · 30/12/2026",
-    url:"https://www.infobae.com/tecno/2026/12/31/elon-musk-responde-a-la-polemica-entre-grok-y-claude-ellos-no-nos-cortaron-el-acceso-fui-yo/" },
-  { color:"#FF953A", viz:"building", week:false,
-    title:"Metro llega a 70 supermercados en Perú",
-    fig:"70 tiendas", figsub:"Cencosud suma seis aperturas en 2026 con un nuevo Metro",
-    cat:"CONSUMO", source:"Perú Retail · 30/12/2026",
-    url:"https://www.peru-retail.com/metro-inaugura-nueva-tienda-y-alcanza-los-70-supermercados-en-peru-donde-se-ubica/" }
+  { color:"#FF953A", viz:"gauge", week:false,
+    title:"Inflación sube a 7.47%, la mayor desde 2023",
+    fig:"7.47%", figsub:"IPC Lima de diciembre; 10 meses fuera del rango meta del BCRP (1% a 3%)",
+    cat:"ECONOMÍA", source:"Gestión · 01/01/2027",
+    url:"https://gestion.pe/economia/inflacion-rompe-la-barrera-del-7-en-diciembre-2026-y-sube-a-su-mayor-nivel-desde-2023-golpe-al-poder-adquisitivo-de-los-hogares-noticia/" },
+  { color:"#E6299C", viz:"people", week:false,
+    title:"Gobierno alista régimen laboral único mype",
+    fig:"15 días", figsub:"de vacaciones mype hoy; MTPE y MEF estudian unificar regímenes y no castigar crecer",
+    cat:"RRHH", source:"Gestión · 01/01/2027",
+    url:"https://gestion.pe/economia/management-empleo/gobierno-de-keiko-fujimori-alista-nuevo-regimen-laboral-para-las-mypes-lo-que-adelanta-juan-sheput-ministro-de-trabajo-noticia/" },
+  { color:"#10A37F", viz:"openai", week:false,
+    title:"Codex enviaba código aunque se desactivara",
+    fig:"Junio", figsub:"desde un error de junio, la app mandaba cambios de código a OpenAI sin respetar el ajuste",
+    cat:"IA", source:"Infobae · 31/12/2026",
+    url:"https://www.infobae.com/tecno/2026/12/31/openai-apaga-una-funcion-de-su-asistente-codex-que-enviaba-codigo-aunque-el-usuario-lo-desactivara/" },
+  { color:"#FF953A", viz:"cart", week:false,
+    title:"PedidosYa lidera el delivery con 52% en Perú",
+    fig:"52%", figsub:"cuota según medición interna; relanzó 40 distritos en periferia y provincias",
+    cat:"CONSUMO", source:"Gestión · 01/01/2027",
+    url:"https://gestion.pe/economia/empresas/pedidosya-ve-potencial-para-duplicar-negocio-de-supermercados-e-impulsa-crecimiento-en-periferias-de-lima-y-provincias-noticia/" }
     ],
 
 
@@ -251,7 +251,7 @@ window.NOTICIERO = {
     crono:{ anio:2026, dias:[29,27,30,30,30,29,30,28,30,30,27,30] } }
 
 },
-  DATO: "Estado a 7 a. m.–3 p. m. desde enero por El Niño: ofrece a tus clientes dotación temporal para turnos ajustados y un check de compliance laboral antes de la campaña de verano.",
+  DATO: "Inflación en 7.47% y mypes en revisión: ofrece a tus clientes planilla tercerizada con costos laborales previsibles y un <b>check de compliance</b> antes del nuevo régimen.",
 
 
 
